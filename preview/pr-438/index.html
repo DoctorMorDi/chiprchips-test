@@ -21,6 +21,11 @@
         window.stop();
         location.replace('repair.html' + location.search);
       }
+      // Krimklubben (#454) likewise: krim.html, or ?krim for short.
+      if (new URLSearchParams(location.search).has('krim')) {
+        window.stop();
+        location.replace('krim.html' + location.search);
+      }
       // Måsekrigen, the online game with Einar at bedtime (#364), likewise: masekrigen.html, or ?maaker for short.
       if (new URLSearchParams(location.search).has('maaker')) {
         window.stop();
@@ -104,31 +109,34 @@
     </script>
     <link rel="icon" type="image/png" sizes="32x32" href="icons/game-32.png" />
     <link rel="apple-touch-icon" href="icons/game-180.png" />
-    <script type="module" crossorigin src="./assets/main-B2YM_ZYf.js"></script>
+    <script type="module" crossorigin src="./assets/main-Bcr9ymEq.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
-    <link rel="modulepreload" crossorigin href="./assets/routine-CuyBmnS-.js">
+    <link rel="modulepreload" crossorigin href="./assets/routine-CL698qRk.js">
     <link rel="modulepreload" crossorigin href="./assets/calendar-BWMHBLCV.js">
-    <link rel="modulepreload" crossorigin href="./assets/calendar-DtJUQjiM.js">
-    <link rel="modulepreload" crossorigin href="./assets/i18n-ycGM0WXs.js">
-    <link rel="modulepreload" crossorigin href="./assets/relationships-DTzIVyj4.js">
-    <link rel="modulepreload" crossorigin href="./assets/play-WwJdS-z4.js">
-    <link rel="modulepreload" crossorigin href="./assets/league-CWhqTXbm.js">
-    <link rel="modulepreload" crossorigin href="./assets/stamps-DuRN9rO0.js">
+    <link rel="modulepreload" crossorigin href="./assets/state-qMnYlVqJ.js">
+    <link rel="modulepreload" crossorigin href="./assets/calendar-DRFM8VfY.js">
+    <link rel="modulepreload" crossorigin href="./assets/i18n-r2_GjjM5.js">
+    <link rel="modulepreload" crossorigin href="./assets/relationships-CcqB3RV3.js">
+    <link rel="modulepreload" crossorigin href="./assets/play-wtyPaVYK.js">
+    <link rel="modulepreload" crossorigin href="./assets/save-Et3eoKhH.js">
     <link rel="modulepreload" crossorigin href="./assets/phaser.esm-C0r02wnA.js">
-    <link rel="modulepreload" crossorigin href="./assets/scene-art-jF3KdPb4.js">
+    <link rel="modulepreload" crossorigin href="./assets/league-CkvRt9Id.js">
+    <link rel="modulepreload" crossorigin href="./assets/cast-DguseCmA.js">
     <link rel="modulepreload" crossorigin href="./assets/home_evening-CvFvoHW7.js">
+    <link rel="modulepreload" crossorigin href="./assets/scene-art-0OVQwmO2.js">
     <link rel="modulepreload" crossorigin href="./assets/home-CwvvoBcw.js">
-    <link rel="modulepreload" crossorigin href="./assets/shared-clock-6BHMA3lq.js">
-    <link rel="modulepreload" crossorigin href="./assets/visit-log-Cy29im26.js">
-    <link rel="modulepreload" crossorigin href="./assets/invites-DoPGo1_h.js">
-    <link rel="modulepreload" crossorigin href="./assets/evening-D5T8hWaR.js">
-    <link rel="modulepreload" crossorigin href="./assets/online-BuCPPGxB.js">
+    <link rel="modulepreload" crossorigin href="./assets/shared-clock-DScCS3Ks.js">
+    <link rel="modulepreload" crossorigin href="./assets/visit-log-Duu4SFxz.js">
+    <link rel="modulepreload" crossorigin href="./assets/stamps-DiSwMB67.js">
+    <link rel="modulepreload" crossorigin href="./assets/invites-BEKsx1xI.js">
+    <link rel="modulepreload" crossorigin href="./assets/evening-BTuRt59x.js">
+    <link rel="modulepreload" crossorigin href="./assets/online-BnTNiIUz.js">
     <link rel="modulepreload" crossorigin href="./assets/soundscape-QqfujnN5.js">
     <link rel="modulepreload" crossorigin href="./assets/audio-Ct0c2_eN.js">
-    <link rel="modulepreload" crossorigin href="./assets/news-CoAs9Tk8.js">
-    <link rel="modulepreload" crossorigin href="./assets/scene-I6wFUvfD.js">
+    <link rel="modulepreload" crossorigin href="./assets/news-DrSVG3GB.js">
+    <link rel="modulepreload" crossorigin href="./assets/scene-CrT6G8zB.js">
     <link rel="stylesheet" crossorigin href="./assets/main-QvIDLQmf.css">
-    <link rel="stylesheet" crossorigin href="./assets/style-R907Mxap.css">
+    <link rel="stylesheet" crossorigin href="./assets/style-DqsDm64I.css">
   </head>
   <body>
     <div id="stage"></div>
