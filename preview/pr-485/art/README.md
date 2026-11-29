@@ -387,11 +387,13 @@ hall, garderobe, huddle, ep3 chips line, hygiene lock, RVL or painted pictures.
 
 ## The trip to work (#484)
 
-Codex (GPT Image) via HUB on corvus, 2026-11-29, one take each, own work, same licence as the rest of the game's art;
-no people, text, brands, sun or weather (the stage adds the morning's light, rain and snow). Prompts in the project
-folder `art/commute/prompts-v1.md`; masters (1920 x 1080 PNG) at the project folder root (`commute-1a-bus-interior.png`,
-`commute-1b-bus-outside.png`, `commute-2a-bike-handlebar.png`, `commute-2b-bike-road.png`) and on corvus in
-`D:\Assets\Art\codex-2026-11-29\commute`. Converted to webp (quality 85) by hand.
+Codex (GPT Image) via HUB on corvus, 2026-11-29, four rounds (picked by a Fable 5.2 review), own work, same licence
+as the rest of the game's art; no people, text, brands, sun or weather (the stage adds the morning's light, rain and
+snow). Prompts in the project folder `art/commute/prompts-v1.md`, reviews in `art/commute/v3-review/` and `v4-review/`;
+masters (1920 x 1080 PNG) at the project folder root (`commute-1a-bus-interior-mirrored-v4.png`, `commute-1b-v4-B.png`,
+`commute-2a-bike-handlebar.png`, `commute-2b-v4-B.png`) and on corvus in `D:\Assets\Art\codex-2026-11-29\commute`.
+The bus interior is mirrored, so the window is on the right and looks south to Søm on the real (concrete) Varoddbrua.
+Converted to webp (quality 85) by hand.
 
 - `backgrounds/commute_bus_interior.webp` + `.json` (alpha: the side windows are see-through) over
   `backgrounds/commute_bus_outside.webp` (the view over Varoddbrua): scene `commute_bus`.
