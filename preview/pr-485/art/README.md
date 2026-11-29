@@ -387,11 +387,11 @@ hall, garderobe, huddle, ep3 chips line, hygiene lock, RVL or painted pictures.
 
 ## The trip to work (#484)
 
-Codex (GPT Image) via HUB on corvus, 2026-11-29, five rounds (picked by a Fable 5.2 review, checked against the owner's photos of the bridge), own work, same licence
+Codex (GPT Image) via HUB on corvus, 2026-11-29, five rounds, bike six (picked by a Fable 5.2 review, checked against the owner's photos of the bridge), own work, same licence
 as the rest of the game's art; no people, text, brands, sun or weather (the stage adds the morning's light, rain and
-snow). Prompts in the project folder `art/commute/prompts-v1.md`, reviews in `art/commute/v3-review/`, `v4-review/` and `v5-review/`;
+snow). Prompts in the project folder `art/commute/prompts-v1.md`, reviews in `art/commute/v3-review/`, `v4-review/`, `v5-review/` and `v6-review/`;
 masters (1920 x 1080 PNG) at the project folder root (`commute-1a-bus-interior-mirrored-v4.png`, `commute-1b-v5-B.png`,
-`commute-2a-bike-handlebar.png`, `commute-2b-v5-D.png`) and on corvus in `D:\Assets\Art\codex-2026-11-29\commute`.
+`commute-2a-bike-handlebar.png`, `commute-2b-v6-B.png`) and on corvus in `D:\Assets\Art\codex-2026-11-29\commute`.
 The bus interior is mirrored, so the window is on the right and looks south over open water from the real (concrete) Varoddbrua.
 Converted to webp (quality 85) by hand.
 
