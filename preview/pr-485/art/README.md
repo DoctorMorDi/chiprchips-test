@@ -384,3 +384,16 @@ CC BY models in the reception pictures (pano_reception, reception_wide, receptio
 
 The reception's sky is kloofendal_overcast_puresky (Poly Haven, CC0). No CC BY asset in the peeler, canteen, production
 hall, garderobe, huddle, ep3 chips line, hygiene lock, RVL or painted pictures.
+
+## The trip to work (#484)
+
+Codex (GPT Image) via HUB on corvus, 2026-11-29, one take each, own work, same licence as the rest of the game's art;
+no people, text, brands, sun or weather (the stage adds the morning's light, rain and snow). Prompts in the project
+folder `art/commute/prompts-v1.md`; masters (1920 x 1080 PNG) at the project folder root (`commute-1a-bus-interior.png`,
+`commute-1b-bus-outside.png`, `commute-2a-bike-handlebar.png`, `commute-2b-bike-road.png`) and on corvus in
+`D:\Assets\Art\codex-2026-11-29\commute`. Converted to webp (quality 85) by hand.
+
+- `backgrounds/commute_bus_interior.webp` + `.json` (alpha: the side windows are see-through) over
+  `backgrounds/commute_bus_outside.webp` (the view over Varoddbrua): scene `commute_bus`.
+- `backgrounds/commute_bike_handlebar.webp` + `.json` (alpha: all but the blue bike's handlebars and basket) over
+  `backgrounds/commute_bike_road.webp` (the cycle lane on the bridge): scene `commute_bike`.
