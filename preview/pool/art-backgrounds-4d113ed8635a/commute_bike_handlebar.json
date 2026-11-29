@@ -1,0 +1,9 @@
+{
+ "id": "commute_bike_handlebar",
+ "image": "commute_bike_handlebar.webp",
+ "size": [1920, 1080],
+ "source_image": "Codex (GPT Image) 2026-11-29, layer of the commute set, prompt in /mnt/project-files/art/commute/prompts-v1.md",
+ "use": "Over the handlebars on the way to work: see-through around the bike, commute_bike_road shows behind it",
+ "note": "First person, nobody is drawn (the player is never shown), so there are no placement rows.",
+ "placement": []
+}

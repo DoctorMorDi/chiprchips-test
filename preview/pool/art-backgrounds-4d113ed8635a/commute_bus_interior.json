@@ -1,0 +1,9 @@
+{
+ "id": "commute_bus_interior",
+ "image": "commute_bus_interior.webp",
+ "size": [1920, 1080],
+ "source_image": "Codex (GPT Image) 2026-11-29, layer of the commute set, prompt in /mnt/project-files/art/commute/prompts-v1.md",
+ "use": "Inside the bus on the way to work: the window is see-through, commute_bus_outside shows behind it",
+ "note": "First person, nobody is drawn (the player is never shown), so there are no placement rows.",
+ "placement": []
+}
