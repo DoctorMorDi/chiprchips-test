@@ -1,0 +1,1 @@
+import{a as e}from"./audio-BvfWXrxR.js";import{t}from"./music-control-Cz2t9vWa.js";var n=null;function r(r,i={}){if(!n){n=t(),n.classList.add(`music-float`);for(let e of[`keydown`,`keyup`])n.addEventListener(e,e=>e.stopPropagation())}n.isConnected||document.body.append(n),e(r,i)}function i(e){r(null),r(e,{fromTop:!0})}export{r as n,i as t};
