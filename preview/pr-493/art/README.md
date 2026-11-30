@@ -258,6 +258,16 @@ Codex GPT Image via HUB, 2026-11-24, approved by the owner) and `art/football/op
 watch (-v2), Sålen); own work, same licence as the rest of the game's art. Vifta, Sebb and Sålen still wear their
 first kits, without the team logos of the 2026-11-23 kits.
 
+`football/captains/happy-moyo/`: CRC's own captain (owner 2026-11-30), cut the same way from the approved company-kit
+poses `art/football/happy_crc-kit_*.png` (2026-11-05); shown on the TV screens before a match.
+
+## Football crests on the TV screens (2026-11-30)
+
+`football/logos/<team>.webp` (256 px, trimmed and squared) for the local teams and the three national-finals teams:
+the crests on the approved kits (project folder `art/football/kits/logos/`, Codex via HUB 2026-11-23/24; Kjesken =
+the approved KC flake) and the approved NM crests without shields (`art/codex-2026-11-15/nm-crests/crest-*.png`).
+Own work, same licence as the rest of the game's art. Shown on the TV screens of a company match («Kveldskampen»).
+
 ## The city map (#294, painted map)
 
 `citymap/kristiansand.webp` (1774 x 887, map v4, north up, no text): Kristiansand and around, from Søgne to the
