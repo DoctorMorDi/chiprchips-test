@@ -1,0 +1,1 @@
+import{a as e}from"./audio-BvfWXrxR.js";import{t}from"./music-control-CC4m_P2Q.js";var n=null;function r(r,i={}){n||(n=t(),n.classList.add(`music-float`)),n.isConnected||document.body.append(n),e(r,i)}function i(e){r(null),r(e,{fromTop:!0})}export{r as n,i as t};
