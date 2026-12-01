@@ -422,4 +422,8 @@ Trimmed to what is drawn and scaled by `tools/art/build_emoji_swap_pack.py`; the
 - `stall/hatch.webp`, `heat.webp`, `batter.webp`, `day-practice.webp`: Dugnadsbua (`content/stall/stall.yml`).
 - `souvenirs/bike-card.webp`: the Ep4 bike shed card on the home table (`content/home/home.yml`, #475).
 - `guitar/lars-owe_ready.webp`, `lesson_strum.webp` (lesson_strum v2-B), `strum-pick.webp`: Lars-Owe's strumming
-  lesson on Vanskelig and the phone strum pad (#406).
+  lesson on Vanskelig (the close-up is the place picture beside the menu) and the phone strum pad (#406).
+- `souvenirs/thermos.webp`, `mutter.webp`, `note.webp`, `poster.webp`, `potato-0..3.webp` and `stall/day-cup.webp`:
+  Codex batch of 2026-11-14 (`art/codex-2026-11-14/home/` and `prizes/` in the project folder, README there), approved
+  by the owner 2026-12-01. No text in the pictures: Per's note and the band's name are laid over them in code
+  (`written:` in `content/home/home.yml`; handwriting font Caveat, OFL, `@fontsource/caveat`).
