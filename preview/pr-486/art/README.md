@@ -258,6 +258,16 @@ Codex GPT Image via HUB, 2026-11-24, approved by the owner) and `art/football/op
 watch (-v2), Sålen); own work, same licence as the rest of the game's art. Vifta, Sebb and Sålen still wear their
 first kits, without the team logos of the 2026-11-23 kits.
 
+`football/captains/happy-moyo/`: CRC's own captain (owner 2026-11-30), cut the same way from the approved company-kit
+poses `art/football/happy_crc-kit_*.png` (2026-11-05); shown on the TV screens before a match.
+
+## Football crests on the TV screens (2026-11-30)
+
+`football/logos/<team>.webp` (256 px, trimmed and squared) for the local teams and the three national-finals teams:
+the crests on the approved kits (project folder `art/football/kits/logos/`, Codex via HUB 2026-11-23/24; Kjesken =
+the approved KC flake) and the approved NM crests without shields (`art/codex-2026-11-15/nm-crests/crest-*.png`).
+Own work, same licence as the rest of the game's art. Shown on the TV screens of a company match («Kveldskampen»).
+
 ## The city map (#294, painted map)
 
 `citymap/kristiansand.webp` (1774 x 887, map v4, north up, no text): Kristiansand and around, from Søgne to the
@@ -357,6 +367,18 @@ batch). Built by `tools/art/build_jul_pack.py`:
 
 - `backgrounds/torvet_julemarked.webp` (1672 x 940) + `.json`: Torvet as a Christmas market in light snow (take B,
   `scenes/torvet-julemarked-B.png`). Same framing as the 17. mai pictures, so the same camera and placement table.
+
+From the Christmas night batch of 2026-11-30 (Codex via HUB on corvus, project folder `art/codex-2026-11-30-jul-natt/final/`,
+picks and redos in its `REVIEW.md`; owner approved 2026-12-01), same script:
+
+- `jul/*.webp`: close-ups, gifts and the two message photos shown beside a story line (`image` in `content/weeks/week-37.yml`).
+- `layers/jul-tree-gifts`, `jul-long-table`, `jul-garland.webp`: cut-outs that stand in the canteen (`layers` with `x` in
+  `content/scene-art.json`): the tree on Thursday, tree, long table and garland on Christmas Eve.
+- `characters/jorunn|juan-pablo|per/jul/<pose>.webp`: Christmas Eve clothes (outfit `jul`; everyone else wears `off-duty`),
+  plus `juan-pablo/jul/cooking.webp` and `per/jul/door-cake.webp` for one line each (`figure`).
+- `souvenirs/cassette.webp`, `souvenirs/marzipan.webp`: the two home souvenirs.
+- `scenes/stall-front-jul.webp`: `stall-front.webp` with snow on the roof, lights and a garland (overlay take A) for the
+  stall's Christmas market day.
 
 ## Office wing (room review, 2026-11-24)
 
