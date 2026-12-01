@@ -372,8 +372,9 @@ From the Christmas night batch of 2026-11-30 (Codex via HUB on corvus, project f
 picks and redos in its `REVIEW.md`; owner approved 2026-12-01), same script:
 
 - `jul/*.webp`: close-ups, gifts and the two message photos shown beside a story line (`image` in `content/weeks/week-37.yml`).
-- `layers/jul-tree-gifts`, `jul-long-table`, `jul-garland.webp`: cut-outs that stand in the canteen (`layers` with `x` in
-  `content/scene-art.json`): the tree on Thursday, tree, long table and garland on Christmas Eve.
+- `layers/jul-tree-gifts`, `jul-garland.webp`: cut-outs that stand in the canteen (`layers` with `x` in
+  `content/scene-art.json`): the tree on Thursday, tree and garland on Christmas Eve. (A cut-out long table was left
+  out: it stood on top of the canteen's own chairs. A laid table needs a Christmas render of the canteen.)
 - `characters/jorunn|juan-pablo|per/jul/<pose>.webp`: Christmas Eve clothes (outfit `jul`; everyone else wears `off-duty`),
   plus `juan-pablo/jul/cooking.webp` and `per/jul/door-cake.webp` for one line each (`figure`).
 - `souvenirs/cassette.webp`, `souvenirs/marzipan.webp`: the two home souvenirs.
