@@ -36,6 +36,15 @@ Built by `tools/art/build_football_pack.py` from the project folder `art/footbal
 + `.json` (after the match), `characters/<slug>/football/<look|talking|happy>.webp` (the players in their training
 clothes, same cutout format as above) and the BuddyZone photos `content/buddyzone/photos/r-kickabout-happy*.webp`.
 
+## Football buttons and help pictures (#468 follow-up)
+
+`football/ui/<pass|shot|tackle|slide>.webp` (192 px, trimmed to the glyph and squared): the pictures on the two touch
+buttons in a match, pass and shot, or tackle and slide when the other team has the ball. `football/ui/help-<cross|
+header|volley>.webp` (512 x 256): under the cross and the header/volley rows of the controls list. Source:
+AI-generated with Codex's built-in image generation (OpenAI GPT Image) via HUB on corvus, 2026-11-27/28, for this
+project; own work, same licence as the rest of the game's art. Masters (512 / 1024 x 512 px RGBA) and the brief in the
+project folder `art/codex-2026-11-28-natt/` (`final/fb-*.png`, `BRIEF.md`). Approved by the owner 2026-12-01.
+
 ## Malaga company logos (#353)
 
 `football/logos/<team>.webp` (128 px, trimmed and squared): the seven company logos of the teams from abroad in Malaga,
@@ -375,8 +384,10 @@ picks and redos in its `REVIEW.md`; owner approved 2026-12-01), same script:
 - `layers/jul-tree-gifts`, `jul-garland.webp`: cut-outs that stand in the canteen (`layers` with `x` in
   `content/scene-art.json`): the tree on Thursday, tree and garland on Christmas Eve. (A cut-out long table was left
   out: it stood on top of the canteen's own chairs. A laid table needs a Christmas render of the canteen.)
-- `characters/jorunn|juan-pablo|per/jul/<pose>.webp`: Christmas Eve clothes (outfit `jul`; everyone else wears `off-duty`),
+- `characters/<slug>/jul/<pose>.webp`: Christmas Eve clothes (outfit `jul`) for Jorunn, Juan Pablo and Per (night batch
+  2026-11-30) and Einar, Happy, Lars-Owe, Lukaz, Siri and Unni (night batch 2026-12-02, `build_jul_pack.py --pynt`),
   plus `juan-pablo/jul/cooking.webp` and `per/jul/door-cake.webp` for one line each (`figure`).
+- `characters/einar|happy|unni/vinter/<pose>.webp`: winter clothes on Torvet (outfit `vinter`, night batch 2026-12-02).
 - `souvenirs/cassette.webp`, `souvenirs/marzipan.webp`: the two home souvenirs.
 - `scenes/stall-front-jul.webp`: `stall-front.webp` with snow on the roof, lights and a garland (overlay take A) for the
   stall's Christmas market day.
@@ -430,3 +441,21 @@ Converted to webp (quality 85) by hand.
   `backgrounds/commute_bus_outside.webp` (the view over Varoddbrua): scene `commute_bus`.
 - `backgrounds/commute_bike_handlebar.webp` + `.json` (alpha: all but the blue bike's handlebars and basket) over
   `backgrounds/commute_bike_road.webp` (the cycle lane on the bridge): scene `commute_bike`.
+
+## Pictures instead of emoji (2026-12-01)
+
+Codex (GPT Image) via HUB on corvus, own work, same licence as the rest of the game's art; picks reviewed by Fable 5.2
+and approved by the owner 2026-12-01. Briefs and picks (`PICKS.txt`) in the project folder:
+`art/codex-2026-12-01-natt/`, `art/codex-2026-11-30-jul-natt/` and `art/codex-2026-11-28-natt/` (each `final/`).
+Trimmed to what is drawn and scaled by `tools/art/build_emoji_swap_pack.py`; the content names each picture (`image:`).
+
+- `robots/parts/<part id>.webp`: the parts picker in the robot garage (`content/robots/parts.json`).
+- `flavour/orders/<order id>.webp`: Smakslaben's brief cards (`content/flavour/lab.yml`).
+- `stall/hatch.webp`, `heat.webp`, `batter.webp`, `day-practice.webp`: Dugnadsbua (`content/stall/stall.yml`).
+- `souvenirs/bike-card.webp`: the Ep4 bike shed card on the home table (`content/home/home.yml`, #475).
+- `guitar/lars-owe_ready.webp`, `lesson_strum.webp` (lesson_strum v2-B), `strum-pick.webp`: Lars-Owe's strumming
+  lesson on Vanskelig (the close-up is the place picture beside the menu) and the phone strum pad (#406).
+- `souvenirs/thermos.webp`, `mutter.webp`, `note.webp`, `poster.webp`, `potato-0..3.webp` and `stall/day-cup.webp`:
+  Codex batch of 2026-11-14 (`art/codex-2026-11-14/home/` and `prizes/` in the project folder, README there), approved
+  by the owner 2026-12-01. No text in the pictures: Per's note and the band's name are laid over them in code
+  (`written:` in `content/home/home.yml`; handwriting font Caveat, OFL, `@fontsource/caveat`).
