@@ -445,3 +445,9 @@ figure and scaled to 200 px tall by `tools/art/build_nattb_pack.py`.
 
 - `stall/customers/stall-customer-1..6.webp` (all year) and `stall-customer-winter-1..3.webp` (winter only):
   the queue at Dugnadsbua (`src/stall/customers.ts`).
+
+## Map pins and weather icons (2026-12-02)
+
+Codex (GPT Image) via HUB on corvus, natt-b round 2 (E1-E15), own work, same licence; reviewed by Fable 5.2. Scaled
+from 512 to 128 px. `icons/pin-<kind>.webp`: the city map pins (`src/citymap/main.ts`); `icons/wx-<weather>.webp`: the
+weather in the HUD and on the map (`src/design/icon-art.ts`).
