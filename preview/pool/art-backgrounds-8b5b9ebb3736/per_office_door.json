@@ -1,0 +1,84 @@
+{
+ "id": "per_office_door",
+ "image": "per_office_door.webp",
+ "size": [
+  1920,
+  1080
+ ],
+ "scene_blend": "crc_admin_wing_v2.blend",
+ "use": "per_office reverse angle (towards the door / visitors)",
+ "camera": {
+  "pos_m": [
+   52.1,
+   -0.6,
+   1.6
+  ],
+  "target_m": [
+   45.5,
+   0.6,
+   1.2
+  ],
+  "lens_mm": 24,
+  "sensor_mm": 36.0,
+  "fit": "horizontal",
+  "exposure": 0.0,
+  "rot_euler_deg": [
+   86.59,
+   0.0,
+   79.7
+  ]
+ },
+ "horizon_y_px": 463.7,
+ "eye_height_m": 1.6,
+ "placement": [
+  {
+   "dist_m": 4.0,
+   "feet_y_px": 965.6,
+   "head_y_px": 415.4,
+   "person_175_px": 550.1
+  },
+  {
+   "dist_m": 5.0,
+   "feet_y_px": 867.0,
+   "head_y_px": 425.1,
+   "person_175_px": 441.9
+  },
+  {
+   "dist_m": 6.0,
+   "feet_y_px": 800.8,
+   "head_y_px": 431.5,
+   "person_175_px": 369.3
+  },
+  {
+   "dist_m": 8.0,
+   "feet_y_px": 717.5,
+   "head_y_px": 439.6,
+   "person_175_px": 278.0
+  },
+  {
+   "dist_m": 10.0,
+   "feet_y_px": 667.3,
+   "head_y_px": 444.4,
+   "person_175_px": 222.9
+  },
+  {
+   "dist_m": 14.0,
+   "feet_y_px": 609.5,
+   "head_y_px": 449.9,
+   "person_175_px": 159.6
+  }
+ ],
+ "note": "Web copy at 0.7500 x the render; all *_px values and px_per_* are already scaled to this image. Web cutouts (public/art/characters) are 768 x 1152 with feet at 97 % of the height. Character cutouts (crc-learning-game assets-and-references/characters/*/scenes, 1024 x 1536, feet at ~97 % of the image height, head near the top): scale = person_px / (0.97 * cutout_height_px) where person_px = person_175_px scaled by the character's height / 1.75 m; place the cutout so its bottom edge is at feet_y_px + 0.03 * scaled_height (interpolate person_175_px / feet_y_px between rows). The table is projection only: it says nothing about furniture or walls, so pick a spot with clear floor (or draw foreground objects over the character with a mask). Rows are measured straight ahead of the camera; for this roll-free camera a figure standing anywhere on the same image row has the same height (only its width foreshortens towards the frame edges).",
+ "source_size": [
+  2560,
+  1440
+ ],
+ "source_image": "per_office_door.png",
+ "web_scale": 0.75,
+ "reference_objects": [
+  {"name": "SM_Couch_Per", "type": "sofa", "h_m": 0.944, "l_m": 1.583, "w_m": 0.864, "dist_m": 6.16, "img_box_px": [1086, 582, 1338, 774]},
+  {"name": "RFOW_Chair_Visitor_1", "type": "chair", "h_m": 0.834, "l_m": 0.515, "w_m": 0.469, "dist_m": 2.46, "img_box_px": [918, 870, 1146, 1074]},
+  {"name": "RFOW_Chair_Visitor_2", "type": "chair", "h_m": 0.834, "l_m": 0.515, "w_m": 0.469, "dist_m": 2.47, "img_box_px": [342, 894, 558, 930]}
+ ],
+ "reference_objects_note": "Real sizes in metres of furniture this camera sees (Blender audit, issue #123): h = height, l/w = length/width, dist_m = camera to nearest visible point, img_box_px = box of the visible part in this web image (x0, y0, x1, y1). check = the measured box is outside the normal size for the guessed type (often because it holds more parts, such as a back panel): look before you trust it. Compare a placed figure with an object at the same distance."
+}
