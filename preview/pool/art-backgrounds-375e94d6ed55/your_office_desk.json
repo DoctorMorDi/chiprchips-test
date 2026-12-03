@@ -1,0 +1,93 @@
+{
+ "id": "your_office_desk",
+ "image": "your_office_desk.webp",
+ "size": [
+  1920,
+  1080
+ ],
+ "scene_blend": "crc_admin_wing_v2.blend",
+ "use": "Ep3 your_office: the player's office from the door corner, desk, window and bookcase ahead",
+ "camera": {
+  "pos_m": [
+   65.0,
+   4.1,
+   1.55
+  ],
+  "target_m": [
+   69.05,
+   6.5,
+   0.8
+  ],
+  "lens_mm": 26,
+  "sensor_mm": 36.0,
+  "fit": "horizontal",
+  "exposure": 0.0,
+  "rot_euler_deg": [
+   80.95,
+   -0.0,
+   -59.35
+  ]
+ },
+ "horizon_y_px": 319.0,
+ "eye_height_m": 1.55,
+ "placement": [
+  {
+   "dist_m": 3.0,
+   "feet_y_px": 997.9,
+   "head_y_px": 223.3,
+   "person_175_px": 774.6
+  },
+  {
+   "dist_m": 4.0,
+   "feet_y_px": 838.1,
+   "head_y_px": 247.4,
+   "person_175_px": 590.6
+  },
+  {
+   "dist_m": 5.0,
+   "feet_y_px": 739.1,
+   "head_y_px": 261.8,
+   "person_175_px": 477.3
+  },
+  {
+   "dist_m": 6.0,
+   "feet_y_px": 671.8,
+   "head_y_px": 271.4,
+   "person_175_px": 400.4
+  },
+  {
+   "dist_m": 8.0,
+   "feet_y_px": 586.3,
+   "head_y_px": 283.4,
+   "person_175_px": 302.9
+  },
+  {
+   "dist_m": 10.0,
+   "feet_y_px": 534.2,
+   "head_y_px": 290.5,
+   "person_175_px": 243.6
+  },
+  {
+   "dist_m": 14.0,
+   "feet_y_px": 473.8,
+   "head_y_px": 298.7,
+   "person_175_px": 175.1
+  }
+ ],
+ "note": "Web copy at 0.7500 x the render; all *_px values and px_per_* are already scaled to this image. Web cutouts (public/art/characters) are 768 x 1152 with feet at 97 % of the height. Character cutouts (crc-learning-game assets-and-references/characters/*/scenes, 1024 x 1536, feet at ~97 % of the image height, head near the top): scale = person_px / (0.97 * cutout_height_px) where person_px = person_175_px scaled by the character's height / 1.75 m; place the cutout so its bottom edge is at feet_y_px + 0.03 * scaled_height (interpolate person_175_px / feet_y_px between rows). The table is projection only: it says nothing about furniture or walls, so pick a spot with clear floor (or draw foreground objects over the character with a mask). Rows are measured straight ahead of the camera; for this roll-free camera a figure standing anywhere on the same image row has the same height (only its width foreshortens towards the frame edges).",
+ "source_size": [
+  2560,
+  1440
+ ],
+ "source_image": "your_office_desk.png",
+ "web_scale": 0.75,
+ "reference_objects": [
+  {"name": "SM_Bookshelf_Player", "type": "shelf", "h_m": 2.353, "l_m": 2.013, "w_m": 0.567, "dist_m": 6.01, "img_box_px": [42, 102, 558, 726]},
+  {"name": "SM_Desk_Player", "type": "desk", "h_m": 0.778, "l_m": 1.699, "w_m": 0.704, "dist_m": 4.09, "img_box_px": [714, 522, 1230, 822]},
+  {"name": "SM_Chair_Visitor_Player_1", "type": "chair", "h_m": 0.826, "l_m": 0.546, "w_m": 0.481, "dist_m": 3.28, "img_box_px": [774, 630, 978, 954]},
+  {"name": "SM_Chair_Player", "type": "office chair", "h_m": 1.177, "l_m": 0.621, "w_m": 0.598, "dist_m": 5.02, "img_box_px": [954, 426, 1134, 726]},
+  {"name": "SM_Chair_Visitor_Player_2", "type": "chair", "h_m": 0.826, "l_m": 0.546, "w_m": 0.481, "dist_m": 3.86, "img_box_px": [522, 594, 714, 882]},
+  {"name": "SM_Trash_Player", "type": "bin", "h_m": 0.36, "l_m": 0.27, "w_m": 0.27, "dist_m": 4.48, "img_box_px": [1230, 690, 1302, 810]}
+ ],
+ "reference_objects_note": "Real sizes in metres of furniture this camera sees (Blender audit, issue #123): h = height, l/w = length/width, dist_m = camera to nearest visible point, img_box_px = box of the visible part in this web image (x0, y0, x1, y1). check = the measured box is outside the normal size for the guessed type (often because it holds more parts, such as a back panel): look before you trust it. Compare a placed figure with an object at the same distance."
+}
