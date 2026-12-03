@@ -339,6 +339,9 @@ The same folder also holds the pictures for the sticker book (`content/stickers/
   (1254 px), brief `art/sticker-book-r2/batch-a/BRIEF-A.md`. AI-generated with Codex's built-in image generation (OpenAI
   GPT Image) on corvus, 2026-12-03, for this project, with the Byggesettet and phone stickers as style references.
   Owner said yes to the batch 2026-12-03.
+- Batch B (25): the `fish-*`, `gt-*`, `gulls-*`, `mp-*`, `or-*`, `rb-*` and `sled-*` stickers. Originals in the project
+  folder `art/sticker-book-r2/batch-b/<id>.png` (1024 px). AI-generated with Codex's built-in image generation (OpenAI
+  GPT Image) on corvus, 2026-12-03 (night job), for this project, with the batch-A stickers as style references.
 
 All of these are own work, same licence as the rest of the game's art.
 
@@ -479,3 +482,21 @@ were made. Packing only: trimmed and scaled by `tools/art/build_finished_art_pac
   `art/reparasjonskafeen/` (2026-11).
 - `plot/plants/`, `plot/tubers/`, `plot/actions/`: the potato plot's plant stages, varieties and flaws, and tool
   icons, from `art/potetakeren/` (2026-11). The plot seen from above was already the page's side picture.
+
+## Ep12 week 41, the voucher hunt (#588)
+
+Codex (GPT Image) on corvus, own work, no text or brands, same licence as the rest of the game's art. Owner OK
+2026-12-02 (project file `art/codex-2026-12-02-bilagsjakt/`, Fable review PASS). Packed by hand with PIL:
+
+- `layers/fort_havsalt.webp`: Fort Havsalt, 120 pallets three high, with Luffe in the door (alpha kept). It stands
+  still on `backgrounds/rvl_docks` in the scene `fort` (a layer with `x` and no `seconds`); the sign's text and a
+  floor shadow are drawn in code (src/stage.ts `stand`). The docks stand in for the finished goods store until it has
+  a picture of its own.
+- `backgrounds/fort_peek.webp` + `.json`: the look through Luffe's door, the 1536 x 1024 picture cropped to 16:9 at
+  y 100-964. Nobody stands in it; its placement rows are the docks'.
+- `characters/bilaget/`: Marianne «Bilaget» Aasen in the Kvadraturen Regnskap kit, from the football captains' poses
+  (`art/football/captains/marianne-aasen_regnskap-kit_*.png`), scaled to the 768 x 1152 cutout size with the head at
+  2.8 % and the feet at 97 %. Neutral, talking and happy exist; listening, worried, annoyed and thinking are stand-ins
+  (neutral), pointing is talking.
+- `content/stickers/art/well-run.webp` (outside this folder): a stand-in for the sticker «Godt løpt», cut from the
+  peek picture, until a sticker in the phone stickers' style is made.
