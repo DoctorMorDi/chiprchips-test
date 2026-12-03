@@ -328,6 +328,20 @@ with Codex's built-in image generation (OpenAI GPT Image) on corvus, 2026-11-15/
 packaging Skipper, the game's robot renders and the Byggesettet stickers as references; own work, same licence as the
 rest of the game's art. Picked by the owner 2026-11-16.
 
+The same folder also holds the pictures for the sticker book (`content/stickers/book.yml`, 192 px, alpha):
+- `kit-*.webp` (12): the Byggesettet stickers from the project folder `art/byggesettet/stickers/` (kit-prop from
+  `propellhunden.png`, kit-nose `nesegrus`, kit-back `revers`, kit-jam `krrk`, kit-headback `bakspeilet`, kit-headoff
+  `hodelos`, kit-earsoff `orelos`, kit-moonwalk `maaneskritt`, kit-everything `fritt-etter-einar`, kit-dare-reverse
+  `revers-bestilling`, kit-dare-straight `rett-fram-egentlig`, kit-dare-helicopter `helikopteret`). AI-generated with
+  Codex (GPT Image) on corvus, 2026-11, for Byggesettet.
+- Batch A (23): friday-meeting, rush-jobs, luffe-treasure, luffe-einar, probation-over, week-after-week, all-rounder,
+  knows-the-town, homely and the 14 `fb-*` stickers. Originals in the project folder `art/sticker-book-r2/batch-a/<id>.png`
+  (1254 px), brief `art/sticker-book-r2/batch-a/BRIEF-A.md`. AI-generated with Codex's built-in image generation (OpenAI
+  GPT Image) on corvus, 2026-12-03, for this project, with the Byggesettet and phone stickers as style references.
+  Owner said yes to the batch 2026-12-03.
+
+All of these are own work, same licence as the rest of the game's art.
+
 ## gulls/ (Måsekrigen, #364)
 
 Einar's webcam faces: head-and-shoulders crops of his off-duty all-year poses (`einar-allyear-*.png` in the project
