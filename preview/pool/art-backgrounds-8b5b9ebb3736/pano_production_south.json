@@ -1,0 +1,103 @@
+{
+ "id": "pano_production_south",
+ "image": "pano_production_south.webp",
+ "size": [
+  4114,
+  1080
+ ],
+ "scene_blend": "crc_plant_bg.blend",
+ "use": "production floor (7A): the line on the left, the workshop wall on the right",
+ "projection": "central_cylindrical_180",
+ "camera": {
+  "pos_m": [
+   0.0,
+   -26.0,
+   1.7
+  ],
+  "facing_m": [
+   0.0,
+   0.0,
+   1.7
+  ],
+  "heading_deg": 90.0,
+  "u_range_deg": [
+   -90.0,
+   90.0
+  ],
+  "v_range_tan": [
+   -0.5177,
+   0.307
+  ],
+  "exposure": 0.0
+ },
+ "horizon_y_px": 402.0,
+ "eye_height_m": 1.7,
+ "px_per_tan": 1309.5,
+ "px_per_rad": 1309.5,
+ "min_dist_m": 3.28,
+ "placement": [
+  {
+   "dist_m": 3.5,
+   "feet_y_px": 1038.0,
+   "head_y_px": 383.3,
+   "person_175_px": 654.8
+  },
+  {
+   "dist_m": 4.0,
+   "feet_y_px": 958.6,
+   "head_y_px": 385.6,
+   "person_175_px": 572.9
+  },
+  {
+   "dist_m": 5.0,
+   "feet_y_px": 847.2,
+   "head_y_px": 388.9,
+   "person_175_px": 458.3
+  },
+  {
+   "dist_m": 6.0,
+   "feet_y_px": 773.0,
+   "head_y_px": 391.1,
+   "person_175_px": 382.0
+  },
+  {
+   "dist_m": 8.0,
+   "feet_y_px": 680.3,
+   "head_y_px": 393.9,
+   "person_175_px": 286.4
+  },
+  {
+   "dist_m": 10.0,
+   "feet_y_px": 624.6,
+   "head_y_px": 395.5,
+   "person_175_px": 229.2
+  },
+  {
+   "dist_m": 14.0,
+   "feet_y_px": 561.0,
+   "head_y_px": 397.3,
+   "person_175_px": 163.7
+  },
+  {
+   "dist_m": 20.0,
+   "feet_y_px": 513.3,
+   "head_y_px": 398.7,
+   "person_175_px": 114.5
+  }
+ ],
+ "note": "Web copy at 0.6428 x the render; all *_px values and px_per_* are already scaled to this image. Web cutouts (public/art/characters) are 768 x 1152 with feet at 97 % of the height. Cylindrical 180-degree strip. Column: x = width/2 + azimuth * px_per_rad (azimuth in radians from the facing direction, negative = camera's left = image left; heading_deg is the facing direction in the building frame, 0 = +X east, 90 = +Y north). Row: a person at horizontal distance d has feet_y = horizon_y + eye_height/d * px_per_tan and height 1.75/d * px_per_tan px in EVERY column; feet are in frame from min_dist_m outwards. The game shows a 16:9 window (height x 16/9 wide) and pans. Character cutouts (crc-learning-game assets-and-references/characters/*/scenes, 1024 x 1536, feet at ~97 % of the image height, head near the top): scale = person_px / (0.97 * cutout_height_px) where person_px = person_175_px scaled by the character's height / 1.75 m; place the cutout so its bottom edge is at feet_y_px + 0.03 * scaled_height (interpolate person_175_px / feet_y_px between rows). The table is projection only: it says nothing about furniture or walls, so pick a spot with clear floor (or draw foreground objects over the character with a mask).",
+ "source_size": [
+  6400,
+  1680
+ ],
+ "source_image": "pano_production_south.png",
+ "web_scale": 0.642813,
+ "reference_objects": [
+  {"name": "SMA_R1_Room_Door2", "type": "door", "h_m": 2.076, "l_m": 1.002, "w_m": 0.341, "dist_m": 10.06, "img_box_px": [3796, 358, 3913, 614]},
+  {"name": "SM_V1_PalletTruck_Body", "type": "pallet jack", "h_m": 1.435, "l_m": 0.985, "w_m": 0.84, "dist_m": 7.73, "img_box_px": [3365, 447, 3531, 673]},
+  {"name": "SM_Door_Large_P2_03", "type": "industrial door", "h_m": 4.0, "l_m": 3.694, "w_m": 0.444, "dist_m": 55.76, "img_box_px": [2072, 349, 2150, 437]},
+  {"name": "SM_Door_Large_P2_11", "type": "industrial door", "h_m": 4.0, "l_m": 3.694, "w_m": 0.444, "dist_m": 55.59, "img_box_px": [1964, 349, 2042, 437]},
+  {"name": "SM_R1_Room_FastDoor1_Body", "type": "industrial door", "h_m": 4.65, "l_m": 5.29, "w_m": 0.54, "dist_m": 13.29, "img_box_px": [2973, 172, 3218, 535]}
+ ],
+ "reference_objects_note": "Real sizes in metres of furniture this camera sees (Blender audit, issue #123): h = height, l/w = length/width, dist_m = camera to nearest visible point, img_box_px = box of the visible part in this web image (x0, y0, x1, y1). check = the measured box is outside the normal size for the guessed type (often because it holds more parts, such as a back panel): look before you trust it. Compare a placed figure with an object at the same distance."
+}

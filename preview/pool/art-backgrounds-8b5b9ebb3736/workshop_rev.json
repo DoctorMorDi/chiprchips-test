@@ -1,0 +1,85 @@
+{
+ "id": "workshop_rev",
+ "image": "workshop_rev.webp",
+ "size": [
+  1920,
+  1080
+ ],
+ "scene_blend": "crc_plant_bg_workshop_v2.blend",
+ "use": "workshop reverse angle (stores, cage)",
+ "camera": {
+  "pos_m": [
+   19.0,
+   -29.2,
+   1.6
+  ],
+  "target_m": [
+   13.0,
+   -18.0,
+   1.0
+  ],
+  "lens_mm": 22,
+  "sensor_mm": 36.0,
+  "fit": "horizontal",
+  "exposure": -0.5,
+  "rot_euler_deg": [
+   87.3,
+   0.0,
+   28.18
+  ]
+ },
+ "horizon_y_px": 484.6,
+ "eye_height_m": 1.6,
+ "placement": [
+  {
+   "dist_m": 4.0,
+   "feet_y_px": 946.3,
+   "head_y_px": 440.4,
+   "person_175_px": 505.9
+  },
+  {
+   "dist_m": 5.0,
+   "feet_y_px": 855.3,
+   "head_y_px": 449.2,
+   "person_175_px": 406.0
+  },
+  {
+   "dist_m": 6.0,
+   "feet_y_px": 794.2,
+   "head_y_px": 455.2,
+   "person_175_px": 339.1
+  },
+  {
+   "dist_m": 8.0,
+   "feet_y_px": 717.6,
+   "head_y_px": 462.5,
+   "person_175_px": 255.1
+  },
+  {
+   "dist_m": 10.0,
+   "feet_y_px": 671.3,
+   "head_y_px": 467.0,
+   "person_175_px": 204.4
+  },
+  {
+   "dist_m": 14.0,
+   "feet_y_px": 618.3,
+   "head_y_px": 472.0,
+   "person_175_px": 146.3
+  }
+ ],
+ "note": "Web copy at 0.7500 x the render; all *_px values and px_per_* are already scaled to this image. Web cutouts (public/art/characters) are 768 x 1152 with feet at 97 % of the height. Character cutouts (crc-learning-game assets-and-references/characters/*/scenes, 1024 x 1536, feet at ~97 % of the image height, head near the top): scale = person_px / (0.97 * cutout_height_px) where person_px = person_175_px scaled by the character's height / 1.75 m; place the cutout so its bottom edge is at feet_y_px + 0.03 * scaled_height (interpolate person_175_px / feet_y_px between rows). The table is projection only: it says nothing about furniture or walls, so pick a spot with clear floor (or draw foreground objects over the character with a mask). Rows are measured straight ahead of the camera; for this roll-free camera a figure standing anywhere on the same image row has the same height (only its width foreshortens towards the frame edges).",
+ "source_size": [
+  2560,
+  1440
+ ],
+ "source_image": "workshop_rev.png",
+ "web_scale": 0.75,
+ "reference_objects": [
+  {"name": "WS2_Workbench", "type": "workbench", "h_m": 1.785, "l_m": 1.691, "w_m": 0.806, "dist_m": 7.29, "img_box_px": [570, 462, 678, 738], "check": "tall (1.78 m > 1.00)"},
+  {"name": "SMA_R1_Room_Door2", "type": "door", "h_m": 2.076, "l_m": 1.002, "w_m": 0.341, "dist_m": 10.14, "img_box_px": [174, 426, 294, 690]},
+  {"name": "SM_R1_Room_FastDoor1_Body", "type": "industrial door", "h_m": 4.65, "l_m": 5.29, "w_m": 0.54, "dist_m": 14.16, "img_box_px": [738, 234, 942, 378]},
+  {"name": "Fire_Extinguisher_01_LOD0", "type": "fire extinguisher", "h_m": 0.697, "l_m": 0.313, "w_m": 0.198, "dist_m": 10.52, "img_box_px": [330, 546, 354, 630]}
+ ],
+ "reference_objects_note": "Real sizes in metres of furniture this camera sees (Blender audit, issue #123): h = height, l/w = length/width, dist_m = camera to nearest visible point, img_box_px = box of the visible part in this web image (x0, y0, x1, y1). check = the measured box is outside the normal size for the guessed type (often because it holds more parts, such as a back panel): look before you trust it. Compare a placed figure with an object at the same distance."
+}
