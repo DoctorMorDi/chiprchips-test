@@ -484,5 +484,6 @@ Codex (GPT Image) on corvus, own work, no text or brands, same licence as the re
   (`art/football/captains/marianne-aasen_regnskap-kit_*.png`), scaled to the 768 x 1152 cutout size with the head at
   2.8 % and the feet at 97 %. Neutral, talking and happy exist; listening, worried, annoyed and thinking are stand-ins
   (neutral), pointing is talking.
-- `content/stickers/art/well-run.webp` (outside this folder): a stand-in for the sticker «Godt løpt», cut from the
-  peek picture, until a sticker in the phone stickers' style is made.
+- `content/stickers/art/well-run.webp` (outside this folder): the sticker «Godt løpt», Codex on corvus in the sticker
+  book's style (project file `art/sticker-book-r2/extra/well-run.png`, owner OK 2026-12-04), trimmed to its border and
+  scaled to 192 px.
