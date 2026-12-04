@@ -196,6 +196,20 @@ Seen from straight above, facing up the image, with no weather or sun baked in. 
   (orienteering jacket) in winter clothes, made from their character poses with the same framing. Einar's helmet is a
   separate source layer (`winter/einar/helmet-luffe.png`) that the script puts on each pose's head.
 
+## Trail bike «Kjedekast» (#581)
+
+Built by `tools/art/build_bike_pack.py` from the project folder `art/kjedekast/source/` into `bike/`. All
+AI-generated with Codex (GPT Image) on 2026-12-03, own work, in look A of the concept grid (ochre dirt, picked by the
+owner 2026-12-03; parts approved 2026-12-04; Fable-reviewed, three remade). Full-size PNGs also on corvus in
+`test-results\kjedekast-<bike|trail>\`. Seen from straight above, downhill down the image, with no weather or sun
+baked in. Sizes in metres: `BIKE_FRAME`, `TILE`, `SIZE` in `src/bike/art.ts`.
+
+- `ground-heather.webp`, `trail-dirt.webp`: 512 x 512 seamless tiles (4 m and 3 m on the trail).
+- `bike.webp`, `rider.webp`: one shared 384 x 512 frame (1.44 x 1.92 m), front wheel down; the rider's hands sit on
+  the grips when laid on top. `rider-fallen` (a fall in the heather), `chain-off` (the loose chain).
+- `rock-1`, `rock-2`, `roots-1`, `roots-2`, `log`, `drop`, `finish`, `signpost` (blank: the page writes on it),
+  `pine-1`, `pine-2`, `juniper`, each cut to what is in it. (`trail-edge` from the set is not used yet.)
+
 ## Company orienteering (#215, round 2 #283)
 
 Built by `tools/art/build_orienteering_pack.py` from the project folder `art/bedriftsorientering/` into `orienteering/`.
@@ -465,3 +479,21 @@ were made. Packing only: trimmed and scaled by `tools/art/build_finished_art_pac
   `art/reparasjonskafeen/` (2026-11).
 - `plot/plants/`, `plot/tubers/`, `plot/actions/`: the potato plot's plant stages, varieties and flaws, and tool
   icons, from `art/potetakeren/` (2026-11). The plot seen from above was already the page's side picture.
+
+## Ep12 week 41, the voucher hunt (#588)
+
+Codex (GPT Image) on corvus, own work, no text or brands, same licence as the rest of the game's art. Owner OK
+2026-12-02 (project file `art/codex-2026-12-02-bilagsjakt/`, Fable review PASS). Packed by hand with PIL:
+
+- `layers/fort_havsalt.webp`: Fort Havsalt, 120 pallets three high, with Luffe in the door (alpha kept). It stands
+  still on `backgrounds/rvl_docks` in the scene `fort` (a layer with `x` and no `seconds`); the sign's text and a
+  floor shadow are drawn in code (src/stage.ts `stand`). The docks stand in for the finished goods store until it has
+  a picture of its own.
+- `backgrounds/fort_peek.webp` + `.json`: the look through Luffe's door, the 1536 x 1024 picture cropped to 16:9 at
+  y 100-964. Nobody stands in it; its placement rows are the docks'.
+- `characters/bilaget/`: Marianne «Bilaget» Aasen in the Kvadraturen Regnskap kit, from the football captains' poses
+  (`art/football/captains/marianne-aasen_regnskap-kit_*.png`), scaled to the 768 x 1152 cutout size with the head at
+  2.8 % and the feet at 97 %. Neutral, talking and happy exist; listening, worried, annoyed and thinking are stand-ins
+  (neutral), pointing is talking.
+- `content/stickers/art/well-run.webp` (outside this folder): a stand-in for the sticker «Godt løpt», cut from the
+  peek picture, until a sticker in the phone stickers' style is made.
