@@ -216,6 +216,23 @@ image of the concept grid (grey grit over granite). `ground-granite.webp` (5 m t
 `slab` (bare rock patches along the trail), `step` (the granite step, the drop rule), `cairn`, `crack-heather`,
 `berry-mat`. The bike, rider, rocks, pines, juniper, sign and finish are shared with look A.
 
+## Gravel rally «Folkracet» (#582)
+
+Built by `tools/art/build_rally_pack.py` from the project folder `art/folkracet/source/` into `rally/`. All
+AI-generated with Codex (GPT Image) on 2026-12-04, own work, in the photoreal look (top left of concept grid round 2,
+`art/folkracet/folkracet-concept-r2-preview.jpg`, picked by the owner 2026-12-04; later maybe renders of 3D models).
+Full-size PNGs also on corvus in `test-results\folkracet\parts\`. Seen from straight above with no text, numbers,
+badges, weather or sun baked in (the page writes the start numbers; rain is side-sky plus a darker tint). Sizes in
+metres: `CAR_FRAME`, `TILE`, `SIZE` in `src/rally/art.ts`.
+
+- `car-red-estate.webp` (Lars-Owe's estate) and `car-green-hatch.webp` (Kjesken's hatchback): 288 x 512 frames, nose
+  up, a blank white roof disc; `car-*-mud.webp` in the same frame, laid on top after rain.
+- `tex-gravel.webp` (the track, 4 m tile), `tex-ground.webp` (the pit round it, 6 m tile): 512 x 512 seamless.
+- `prop-tyre` (the tyre walls; stacked three high every 18 m), `prop-gravel-heap`, `prop-crusher`, `prop-pine`,
+  `prop-birch`, `prop-fence-crowd` (heads from above, no faces), `prop-gantry`, each cut to what is in it.
+- `pit-screen.webp` (1024 x 576): the estate in the depot with the bonnet up, from the side, on the pit screen.
+- Not used: `tex-shoulder` (tiles one way only) and `prop-tyre-stack` (reads as one thick tyre).
+
 ## Company orienteering (#215, round 2 #283)
 
 Built by `tools/art/build_orienteering_pack.py` from the project folder `art/bedriftsorientering/` into `orienteering/`.
