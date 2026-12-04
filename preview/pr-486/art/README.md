@@ -196,6 +196,20 @@ Seen from straight above, facing up the image, with no weather or sun baked in. 
   (orienteering jacket) in winter clothes, made from their character poses with the same framing. Einar's helmet is a
   separate source layer (`winter/einar/helmet-luffe.png`) that the script puts on each pose's head.
 
+## Trail bike «Kjedekast» (#581)
+
+Built by `tools/art/build_bike_pack.py` from the project folder `art/kjedekast/source/` into `bike/`. All
+AI-generated with Codex (GPT Image) on 2026-12-03, own work, in look A of the concept grid (ochre dirt, picked by the
+owner 2026-12-03; parts approved 2026-12-04; Fable-reviewed, three remade). Full-size PNGs also on corvus in
+`test-results\kjedekast-<bike|trail>\`. Seen from straight above, downhill down the image, with no weather or sun
+baked in. Sizes in metres: `BIKE_FRAME`, `TILE`, `SIZE` in `src/bike/art.ts`.
+
+- `ground-heather.webp`, `trail-dirt.webp`: 512 x 512 seamless tiles (4 m and 3 m on the trail).
+- `bike.webp`, `rider.webp`: one shared 384 x 512 frame (1.44 x 1.92 m), front wheel down; the rider's hands sit on
+  the grips when laid on top. `rider-fallen` (a fall in the heather), `chain-off` (the loose chain).
+- `rock-1`, `rock-2`, `roots-1`, `roots-2`, `log`, `drop`, `finish`, `signpost` (blank: the page writes on it),
+  `pine-1`, `pine-2`, `juniper`, each cut to what is in it. (`trail-edge` from the set is not used yet.)
+
 ## Company orienteering (#215, round 2 #283)
 
 Built by `tools/art/build_orienteering_pack.py` from the project folder `art/bedriftsorientering/` into `orienteering/`.
@@ -328,6 +342,26 @@ with Codex's built-in image generation (OpenAI GPT Image) on corvus, 2026-11-15/
 packaging Skipper, the game's robot renders and the Byggesettet stickers as references; own work, same licence as the
 rest of the game's art. Picked by the owner 2026-11-16.
 
+The same folder also holds the pictures for the sticker book (`content/stickers/book.yml`, 192 px, alpha):
+- `kit-*.webp` (12): the Byggesettet stickers from the project folder `art/byggesettet/stickers/` (kit-prop from
+  `propellhunden.png`, kit-nose `nesegrus`, kit-back `revers`, kit-jam `krrk`, kit-headback `bakspeilet`, kit-headoff
+  `hodelos`, kit-earsoff `orelos`, kit-moonwalk `maaneskritt`, kit-everything `fritt-etter-einar`, kit-dare-reverse
+  `revers-bestilling`, kit-dare-straight `rett-fram-egentlig`, kit-dare-helicopter `helikopteret`). AI-generated with
+  Codex (GPT Image) on corvus, 2026-11, for Byggesettet.
+- Batch A (23): friday-meeting, rush-jobs, luffe-treasure, luffe-einar, probation-over, week-after-week, all-rounder,
+  knows-the-town, homely and the 14 `fb-*` stickers. Originals in the project folder `art/sticker-book-r2/batch-a/<id>.png`
+  (1254 px), brief `art/sticker-book-r2/batch-a/BRIEF-A.md`. AI-generated with Codex's built-in image generation (OpenAI
+  GPT Image) on corvus, 2026-12-03, for this project, with the Byggesettet and phone stickers as style references.
+  Owner said yes to the batch 2026-12-03.
+- Batch B (25): the `fish-*`, `gt-*`, `gulls-*`, `mp-*`, `or-*`, `rb-*` and `sled-*` stickers. Originals in the project
+  folder `art/sticker-book-r2/batch-b/<id>.png` (1024 px). AI-generated with Codex's built-in image generation (OpenAI
+  GPT Image) on corvus, 2026-12-03 (night job), for this project, with the batch-A stickers as style references.
+- Batch C (25): the `fl-*`, `krim-*`, `plot-*`, `quiz-*`, `rep-*`, `stall-*` stickers and kit-builders, kit-built,
+  kit-dares, kit-finds. Originals in the project folder `art/sticker-book-r2/batch-c/<id>.png` (1024 px). Made the
+  same way as batch B, 2026-12-03 (night job). Owner said yes to batches B and C 2026-12-04.
+
+All of these are own work, same licence as the rest of the game's art.
+
 ## gulls/ (Måsekrigen, #364)
 
 Einar's webcam faces: head-and-shoulders crops of his off-duty all-year poses (`einar-allyear-*.png` in the project
@@ -459,3 +493,54 @@ Trimmed to what is drawn and scaled by `tools/art/build_emoji_swap_pack.py`; the
   Codex batch of 2026-11-14 (`art/codex-2026-11-14/home/` and `prizes/` in the project folder, README there), approved
   by the owner 2026-12-01. No text in the pictures: Per's note and the band's name are laid over them in code
   (`written:` in `content/home/home.yml`; handwriting font Caveat, OFL, `@fontsource/caveat`).
+
+## Stall queue customers (2026-12-02)
+
+Codex (GPT Image) via HUB on corvus, night batch natt-b round 1 (A1-A9), own work, same licence as the rest of the
+game's art; reviewed by Fable 5.2. Brief in the project folder `art/codex-2026-12-02-natt-b/BRIEF.md`. Cropped to the
+figure and scaled to 200 px tall by `tools/art/build_nattb_pack.py`.
+
+- `stall/customers/stall-customer-1..6.webp` (all year) and `stall-customer-winter-1..3.webp` (winter only):
+  the queue at Dugnadsbua (`src/stall/customers.ts`).
+
+## Map pins and weather icons (2026-12-02)
+
+Codex (GPT Image) via HUB on corvus, natt-b round 2 (E1-E15), own work, same licence; reviewed by Fable 5.2. Scaled
+from 512 to 128 px. `icons/pin-<kind>.webp`: the city map pins (`src/citymap/main.ts`); `icons/wx-<weather>.webp`: the
+weather in the HUD and on the map (`src/design/icon-art.ts`).
+
+## Finished pictures packed later (#558, 2026-12-02)
+
+Codex (GPT Image) on corvus, own work, same licence as the rest of the game's art, approved by the owner when they
+were made. Packing only: trimmed and scaled by `tools/art/build_finished_art_pack.py` from the project folder.
+
+- `backgrounds/boathouse.webp` + `.json`: the old boathouse, Ep0 scene `boathouse` (Blytung!'s rehearsal). From
+  `art/codex-2026-11-15/boathouse.png` (night 14-15 Nov, owner OK 2026-11-15). Placement from a camera guessed by eye.
+- `stall/food/<name>.webp`: Dugnadsbua's waffle, sausage in lompe, batter bowls, pots, cold waffle and split sausage,
+  from `art/dugnadsbua/food/` (2026-11).
+- `repair/items/<name>.webp` and `repair/cafe-table.webp`: the repair café's six things and Happy's workbench, from
+  `art/reparasjonskafeen/` (2026-11).
+- `plot/plants/`, `plot/tubers/`, `plot/actions/`: the potato plot's plant stages, varieties and flaws, and tool
+  icons, from `art/potetakeren/` (2026-11). The plot seen from above was already the page's side picture.
+
+## Ep12 week 41, the voucher hunt (#588)
+
+Codex (GPT Image) on corvus, own work, no text or brands, same licence as the rest of the game's art. Owner OK
+2026-12-02 (project file `art/codex-2026-12-02-bilagsjakt/`, Fable review PASS). Packed by hand with PIL:
+
+- `backgrounds/rvl_docks_fort.webp` + `.json`: Fort Havsalt built in Blender on corvus (2026-12-03, owner choice,
+  Fable PASS round 2) from the room's own pallet loads (119 loads, 8 x 5 x 3, block-stacked, door framed with empty
+  pallets) in a copy of the room-fix blend, rendered with the `rvl_docks` camera. Project file
+  `art/blender-2026-12-03-fort-havsalt/` (REPORT.md, sign.txt). The sign is blank: its text is drawn in code (scene
+  `fort`, `sign` in content/scene-art.json, src/stage.ts `sign`). The json is rvl_docks.json with its id and image
+  changed and the fort as its reference object (it hides the dock doors); people stand nearer than 11.9 m. The docks
+  stand in for the finished goods store until it has a picture of its own.
+- `backgrounds/fort_peek.webp` + `.json`: the look through Luffe's door, the 1536 x 1024 picture cropped to 16:9 at
+  y 100-964. Nobody stands in it; its placement rows are the docks'.
+- `characters/bilaget/`: Marianne «Bilaget» Aasen in the Kvadraturen Regnskap kit, from the football captains' poses
+  (`art/football/captains/marianne-aasen_regnskap-kit_*.png`), scaled to the 768 x 1152 cutout size with the head at
+  2.8 % and the feet at 97 %. Neutral, talking and happy exist; listening, worried, annoyed and thinking are stand-ins
+  (neutral), pointing is talking.
+- `content/stickers/art/well-run.webp` (outside this folder): the sticker «Godt løpt», Codex on corvus in the sticker
+  book's style (project file `art/sticker-book-r2/extra/well-run.png`, owner OK 2026-12-04), trimmed to its border and
+  scaled to 192 px.

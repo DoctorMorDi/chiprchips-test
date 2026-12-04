@@ -64,5 +64,247 @@
    ],
    "scale": 1.3
   }
+ },
+ "teams": {
+  "odderoya": {
+   "file": "teams/odderoya.png",
+   "rows": {
+    "bjarne-kvale": 0,
+    "svein-homme": 1,
+    "kenneth-repstad": 2,
+    "tor-egil-stray": 3,
+    "roy-aanensen": 4,
+    "glenn-tveit": 5,
+    "jan-age-sodal": 6
+   }
+  },
+  "kjesken": {
+   "file": "teams/kjesken.png",
+   "rows": {
+    "sebastian-lund": 0,
+    "mathias-fjeld": 1,
+    "jonas-aas": 2,
+    "henrik-tobiassen": 3,
+    "kristoffer-dahl": 4,
+    "emil-sagen": 5,
+    "oliver-nygard": 6
+   }
+  },
+  "betong": {
+   "file": "teams/betong.png",
+   "rows": {
+    "stian-roynas": 0,
+    "geir-olav-eikeland": 1,
+    "oyvind-fidje": 2,
+    "torgeir-lohne": 3,
+    "stale-vatne": 4,
+    "kjetil-birkeland": 5,
+    "arnt-skeie": 6
+   }
+  },
+  "vaktmester": {
+   "file": "teams/vaktmester.png",
+   "rows": {
+    "arvid-mosby": 0,
+    "reidar-fjellestad": 1,
+    "helge-kleveland": 2,
+    "oddvar-rosseland": 3,
+    "trygve-haugland": 4,
+    "terje-haegeland": 5,
+    "sigmund-lindland": 6
+   }
+  },
+  "flekkeroy": {
+   "file": "teams/flekkeroy.png",
+   "rows": {
+    "jarle-lindebo": 0,
+    "eskil-andas": 1,
+    "njal-paulsen": 2,
+    "asbjorn-berge": 3,
+    "roald-kristensen": 4,
+    "ruben-skalevik": 5,
+    "sondre-abrahamsen": 6
+   }
+  },
+  "regnskap": {
+   "file": "teams/regnskap.png",
+   "rows": {
+    "hakon-wiig": 0,
+    "marianne-aasen": 1,
+    "ingrid-thorsen": 2,
+    "preben-holst": 3,
+    "else-nordli": 4,
+    "simen-ovland": 5,
+    "camilla-brekke": 6
+   }
+  },
+  "elektro": {
+   "file": "teams/elektro.png",
+   "rows": {
+    "robin-tonnesen": 0,
+    "daniel-sorensen": 1,
+    "sander-vik": 2,
+    "joakim-bjorvand": 3,
+    "frode-aamodt": 4,
+    "marius-lovdal": 5,
+    "andreas-hodne": 6
+   }
+  },
+  "nordkalotten": {
+   "file": "teams/nordkalotten.png",
+   "rows": {
+    "odd-geir-hanssen": 0,
+    "stein-ove-mikalsen": 1,
+    "roy-arne-jakobsen": 2,
+    "tor-inge-olaisen": 3,
+    "kjell-arne-nilsen": 4,
+    "jan-erik-pedersen": 5,
+    "borre-kristoffersen": 6
+   }
+  },
+  "paraplybyen": {
+   "file": "teams/paraplybyen.png",
+   "rows": {
+    "sindre-haukeland": 0,
+    "gaute-mjelde": 1,
+    "eirik-askeland": 2,
+    "torbjorn-garnes": 3,
+    "arild-soltvedt": 4,
+    "mons-hordvik": 5,
+    "ole-jacob-midtun": 6
+   }
+  },
+  "bjorvika": {
+   "file": "teams/bjorvika.png",
+   "rows": {
+    "herman-astrup": 0,
+    "august-heiberg": 1,
+    "nicolai-bugge": 2,
+    "carl-fredrik-thrane": 3,
+    "jens-wiese": 4,
+    "christian-falkenberg": 5,
+    "wilhelm-sverdrup": 6
+   }
+  },
+  "siesta": {
+   "file": "teams/siesta.png",
+   "rows": {
+    "paco-rueda": 0,
+    "alvaro-quintero": 1,
+    "inigo-salazar": 2,
+    "curro-benitez": 3,
+    "chema-montoya": 4,
+    "nacho-ferrer": 5,
+    "lolo-carmona": 6
+   }
+  },
+  "dip": {
+   "file": "teams/dip.png",
+   "rows": {
+    "bram-de-wilde": 0,
+    "joost-van-leeuwen": 1,
+    "sander-kuipers": 2,
+    "thijs-mulder": 3,
+    "henk-smit": 4,
+    "bas-hendriks": 5,
+    "niels-visser": 6
+   }
+  },
+  "gurk": {
+   "file": "teams/gurk.png",
+   "rows": {
+    "dirk-schuster": 0,
+    "matthias-krause": 1,
+    "torsten-lange": 2,
+    "wolfgang-eckert": 3,
+    "gerd-hoffmann": 4,
+    "bernd-kuhn": 5,
+    "holger-franke": 6
+   }
+  },
+  "catenaccio": {
+   "file": "teams/catenaccio.png",
+   "rows": {
+    "gianluca-moretti": 0,
+    "fabrizio-colombo": 1,
+    "salvatore-greco": 2,
+    "massimo-ferrero": 3,
+    "dino-barbieri": 4,
+    "enzo-marchetti": 5,
+    "pietro-fontana": 6
+   }
+  },
+  "biscuit": {
+   "file": "teams/biscuit.png",
+   "rows": {
+    "gary-whitlock": 0,
+    "wayne-pickersgill": 1,
+    "darren-ogden": 2,
+    "nigel-bickerstaff": 3,
+    "trevor-ramsbottom": 4,
+    "kev-hargreaves": 5,
+    "lee-butterworth": 6
+   }
+  },
+  "fizz": {
+   "file": "teams/fizz.png",
+   "rows": {
+    "duarte-sequeira": 0,
+    "vasco-amaral": 1,
+    "nuno-faria": 2,
+    "helder-couto": 3,
+    "joaquim-barros": 4,
+    "fabio-lemos": 5,
+    "goncalo-brito": 6
+   }
+  },
+  "mochi": {
+   "file": "teams/mochi.png",
+   "rows": {
+    "haruto-ishikawa": 0,
+    "kenji-morita": 1,
+    "daiki-yamane": 2,
+    "takumi-okabe": 3,
+    "shota-nomura": 4,
+    "ryo-fujimoto": 5,
+    "kaito-sugihara": 6
+   }
+  },
+  "churros": {
+   "file": "teams/churros.png",
+   "rows": {
+    "antonio-gallardo": 0,
+    "javi-ortega": 1,
+    "ruben-castillo": 2,
+    "sergio-navarro": 3,
+    "manolo-vidal": 4,
+    "dani-molina": 5,
+    "pablo-serrano": 6
+   }
+  },
+  "croissant": {
+   "file": "teams/croissant.png",
+   "rows": {
+    "etienne-lefevre": 0,
+    "julien-moreau": 1,
+    "theo-garnier": 2,
+    "baptiste-rousseau": 3,
+    "gaspard-bonnet": 4,
+    "lucas-fournier": 5,
+    "hugo-chevalier": 6
+   }
+  },
+  "surstromming": {
+   "file": "teams/surstromming.png",
+   "rows": {
+    "lars-goran-nordstrom": 0,
+    "mikael-sjogren": 1,
+    "pelle-lindqvist": 2,
+    "bosse-ohman": 3,
+    "ulf-wikstrom": 4,
+    "jocke-hedlund": 5,
+    "stig-arne-berglund": 6
+   }
+  }
  }
 }

@@ -18,6 +18,12 @@ size in the game).
   `smakslaben/map-sprite/build_siri_sprite.py` in the project folder adds it in memory and runs the tool for her
   row only, and `append_sprites.py` puts the row under the atlas. For a full rebuild, add the look from the wrapper
   to `LOOKS`, after the last row.
+- `teams/<team>.png` (#532): the other football teams, one small sheet per team (rows in `sprites.json` → `teams`, named
+  by player id: lineup, keeper, bench), loaded only for that team's match. Same frames and outline as `people.png`. Each
+  team wears the kit it wears against Chip'R Chips (Siesta y Fiesta and Surströmming in their away kits, like CRC's navy
+  otherwise), the keeper the keepers' black. Looks per player (skin, hair, build; captains as on their approved
+  cut-outs) are data in `tools/map/team-sprites/team_looks.json`; `build_team_sprites.py` there runs the same Blender
+  tool with those looks, `compose_team_sprites.py` makes the sheets (`run_team_sprites.cmd` on corvus does both).
 - `forklift.png`, `pallet_truck.png`: RVL kit trucks at 1.3x real size, forks pointing down.
 - Every sprite faces DOWN on the map; the game rotates it to the direction of travel (true top-down, so this is exact).
 - A dark 1 px outline keeps white coveralls readable on the light floors.
