@@ -210,6 +210,12 @@ baked in. Sizes in metres: `BIKE_FRAME`, `TILE`, `SIZE` in `src/bike/art.ts`.
 - `rock-1`, `rock-2`, `roots-1`, `roots-2`, `log`, `drop`, `finish`, `signpost` (blank: the page writes on it),
   `pine-1`, `pine-2`, `juniper`, each cut to what is in it. (`trail-edge` from the set is not used yet.)
 
+Look B for the second trail «Svaberga» (#602): from `art/kjedekast/source-b/` (zip
+`art/kjedekast/svaberga-lookB-parts.zip`), same script, Codex on 2026-12-04, own work, Fable PASS, from the top-right
+image of the concept grid (grey grit over granite). `ground-granite.webp` (5 m tile) and `trail-grit.webp` (3 m tile),
+`slab` (bare rock patches along the trail), `step` (the granite step, the drop rule), `cairn`, `crack-heather`,
+`berry-mat`. The bike, rider, rocks, pines, juniper, sign and finish are shared with look A.
+
 ## Company orienteering (#215, round 2 #283)
 
 Built by `tools/art/build_orienteering_pack.py` from the project folder `art/bedriftsorientering/` into `orienteering/`.
@@ -342,6 +348,29 @@ with Codex's built-in image generation (OpenAI GPT Image) on corvus, 2026-11-15/
 packaging Skipper, the game's robot renders and the Byggesettet stickers as references; own work, same licence as the
 rest of the game's art. Picked by the owner 2026-11-16.
 
+The same folder also holds the pictures for the sticker book (`content/stickers/book.yml`, 192 px, alpha):
+- `kit-*.webp` (12): the Byggesettet stickers from the project folder `art/byggesettet/stickers/` (kit-prop from
+  `propellhunden.png`, kit-nose `nesegrus`, kit-back `revers`, kit-jam `krrk`, kit-headback `bakspeilet`, kit-headoff
+  `hodelos`, kit-earsoff `orelos`, kit-moonwalk `maaneskritt`, kit-everything `fritt-etter-einar`, kit-dare-reverse
+  `revers-bestilling`, kit-dare-straight `rett-fram-egentlig`, kit-dare-helicopter `helikopteret`). AI-generated with
+  Codex (GPT Image) on corvus, 2026-11, for Byggesettet.
+- Batch A (23): friday-meeting, rush-jobs, luffe-treasure, luffe-einar, probation-over, week-after-week, all-rounder,
+  knows-the-town, homely and the 14 `fb-*` stickers. Originals in the project folder `art/sticker-book-r2/batch-a/<id>.png`
+  (1254 px), brief `art/sticker-book-r2/batch-a/BRIEF-A.md`. AI-generated with Codex's built-in image generation (OpenAI
+  GPT Image) on corvus, 2026-12-03, for this project, with the Byggesettet and phone stickers as style references.
+  Owner said yes to the batch 2026-12-03.
+- Batch B (25): the `fish-*`, `gt-*`, `gulls-*`, `mp-*`, `or-*`, `rb-*` and `sled-*` stickers. Originals in the project
+  folder `art/sticker-book-r2/batch-b/<id>.png` (1024 px). AI-generated with Codex's built-in image generation (OpenAI
+  GPT Image) on corvus, 2026-12-03 (night job), for this project, with the batch-A stickers as style references.
+- Batch C (25): the `fl-*`, `krim-*`, `plot-*`, `quiz-*`, `rep-*`, `stall-*` stickers and kit-builders, kit-built,
+  kit-dares, kit-finds. Originals in the project folder `art/sticker-book-r2/batch-c/<id>.png` (1024 px). Made the
+  same way as batch B, 2026-12-03 (night job). Owner said yes to batches B and C 2026-12-04.
+- number-cruncher and read-the-dates (2): originals in the project folder `art/sticker-book-r2/batch-d/<id>.png`
+  (1024 px), brief `art/sticker-book-r2/BRIEF-extra2.md`. Made the same way as batch C, 2026-12-04. Owner said yes
+  2026-12-04.
+
+All of these are own work, same licence as the rest of the game's art.
+
 ## gulls/ (Måsekrigen, #364)
 
 Einar's webcam faces: head-and-shoulders crops of his off-duty all-year poses (`einar-allyear-*.png` in the project
@@ -382,6 +411,29 @@ Codex (GPT Image), own work, no text or brands, from the overnight batch of 2026
 - `characters/kasper/`: Kasper Drange, Blytung!'s drummer: v3 neutral, talking, listening, happy, thinking (head held
   straight, owner 2026-11-20) and v2 worried. Annoyed and pointing are stand-ins (neutral, talking) until there is a take.
 - `souvenirs/may17.webp`: the flag in a glass and the rosette (A), the home souvenir.
+
+## Jul på CRC (the Christmas special, week 37)
+
+Codex (GPT Image), own work, no text or brands, from the same overnight batch of 2026-11-20 (owner approved the whole
+batch). Built by `tools/art/build_jul_pack.py`:
+
+- `backgrounds/torvet_julemarked.webp` (1672 x 940) + `.json`: Torvet as a Christmas market in light snow (take B,
+  `scenes/torvet-julemarked-B.png`). Same framing as the 17. mai pictures, so the same camera and placement table.
+
+From the Christmas night batch of 2026-11-30 (Codex via HUB on corvus, project folder `art/codex-2026-11-30-jul-natt/final/`,
+picks and redos in its `REVIEW.md`; owner approved 2026-12-01), same script:
+
+- `jul/*.webp`: close-ups, gifts and the two message photos shown beside a story line (`image` in `content/weeks/week-37.yml`).
+- `layers/jul-tree-gifts`, `jul-garland.webp`: cut-outs that stand in the canteen (`layers` with `x` in
+  `content/scene-art.json`): the tree on Thursday, tree and garland on Christmas Eve. (A cut-out long table was left
+  out: it stood on top of the canteen's own chairs. A laid table needs a Christmas render of the canteen.)
+- `characters/<slug>/jul/<pose>.webp`: Christmas Eve clothes (outfit `jul`) for Jorunn, Juan Pablo and Per (night batch
+  2026-11-30) and Einar, Happy, Lars-Owe, Lukaz, Siri and Unni (night batch 2026-12-02, `build_jul_pack.py --pynt`),
+  plus `juan-pablo/jul/cooking.webp` and `per/jul/door-cake.webp` for one line each (`figure`).
+- `characters/einar|happy|unni/vinter/<pose>.webp`: winter clothes on Torvet (outfit `vinter`, night batch 2026-12-02).
+- `souvenirs/cassette.webp`, `souvenirs/marzipan.webp`: the two home souvenirs.
+- `scenes/stall-front-jul.webp`: `stall-front.webp` with snow on the roof, lights and a garland (overlay take A) for the
+  stall's Christmas market day.
 
 ## Office wing (room review, 2026-11-24)
 
