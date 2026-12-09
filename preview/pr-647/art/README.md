@@ -553,3 +553,6 @@ Codex (GPT Image) on corvus, own work, no text or brands, same licence as the re
 - `content/stickers/art/well-run.webp` (outside this folder): the sticker «Godt løpt», Codex on corvus in the sticker
   book's style (project file `art/sticker-book-r2/extra/well-run.png`, owner OK 2026-12-04), trimmed to its border and
   scaled to 192 px.
+- `content/stickers/art/both-ways.webp` (outside this folder): the sticker «Begge veier over Varoddbrua» (#646), Codex on
+  corvus in the sticker book's style (project file `art/sticker-both-ways/both-ways.png`, one take, 2026-12-09), trimmed
+  to its border and scaled to 192 px.
