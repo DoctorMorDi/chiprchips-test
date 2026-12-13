@@ -1,0 +1,48 @@
+{
+ "id": "fort_peek",
+ "image": "fort_peek.webp",
+ "size": [
+  1920,
+  1080
+ ],
+ "use": "Ep12 week 41 (#588): the close-up through Luffe's door in Fort Havsalt, lit by Bilaget's torch. Nobody stands here; the placement rows are rvl_docks' so the stage can load the scene.",
+ "source_image": "project file art/codex-2026-12-02-bilagsjakt/codex-bilagsjakt/fort-havsalt_peek.png (Codex GPT Image, 1536x1024, cropped to 16:9 at y 100-964)",
+ "placement": [
+  {
+   "dist_m": 4.0,
+   "feet_y_px": 1044.2,
+   "head_y_px": 530.0,
+   "person_175_px": 514.2
+  },
+  {
+   "dist_m": 5.0,
+   "feet_y_px": 944.2,
+   "head_y_px": 533.0,
+   "person_175_px": 411.2
+  },
+  {
+   "dist_m": 6.0,
+   "feet_y_px": 877.5,
+   "head_y_px": 534.9,
+   "person_175_px": 342.6
+  },
+  {
+   "dist_m": 8.0,
+   "feet_y_px": 794.2,
+   "head_y_px": 537.4,
+   "person_175_px": 256.9
+  },
+  {
+   "dist_m": 10.0,
+   "feet_y_px": 744.3,
+   "head_y_px": 538.8,
+   "person_175_px": 205.5
+  },
+  {
+   "dist_m": 14.0,
+   "feet_y_px": 687.2,
+   "head_y_px": 540.5,
+   "person_175_px": 146.7
+  }
+ ]
+}
