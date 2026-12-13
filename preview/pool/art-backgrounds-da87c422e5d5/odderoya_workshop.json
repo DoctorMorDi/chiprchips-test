@@ -1,0 +1,59 @@
+{
+ "size": [
+  1920,
+  1080
+ ],
+ "source": "art/codex-2026-12-03-ventilasjon/ (Codex, take A, the Odder\u00f8ya Ventilasjon workshop; #593); camera estimated by eye from the bench (0.9 m) and the back wall",
+ "camera": {
+  "focal_px": 1500,
+  "horizon_px": 450,
+  "height_m": 1.5
+ },
+ "placement": [
+  {
+   "dist_m": 3.5,
+   "feet_y_px": 1092.9,
+   "person_175_px": 750.0
+  },
+  {
+   "dist_m": 4,
+   "feet_y_px": 1012.5,
+   "person_175_px": 656.2
+  },
+  {
+   "dist_m": 4.5,
+   "feet_y_px": 950.0,
+   "person_175_px": 583.3
+  },
+  {
+   "dist_m": 5,
+   "feet_y_px": 900.0,
+   "person_175_px": 525.0
+  },
+  {
+   "dist_m": 5.5,
+   "feet_y_px": 859.1,
+   "person_175_px": 477.3
+  },
+  {
+   "dist_m": 6,
+   "feet_y_px": 825.0,
+   "person_175_px": 437.5
+  },
+  {
+   "dist_m": 6.5,
+   "feet_y_px": 796.2,
+   "person_175_px": 403.8
+  },
+  {
+   "dist_m": 7,
+   "feet_y_px": 771.4,
+   "person_175_px": 375.0
+  },
+  {
+   "dist_m": 7.5,
+   "feet_y_px": 750.0,
+   "person_175_px": 350.0
+  }
+ ]
+}
