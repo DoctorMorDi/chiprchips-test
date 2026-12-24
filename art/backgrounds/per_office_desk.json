@@ -5,7 +5,7 @@
   1920,
   1080
  ],
- "scene_blend": "crc_admin_wing_v2.blend",
+ "scene_blend": "crc_admin_wing_v2_roomfix.blend",
  "use": "ep00/ep01 per_office (3A), debrief",
  "camera": {
   "pos_m": [
@@ -80,5 +80,14 @@
   1440
  ],
  "source_image": "per_office_desk.png",
- "web_scale": 0.75
+ "web_scale": 0.75,
+ "reference_objects": [
+  {"name": "SM_Bookshelf_Per", "type": "shelf", "h_m": 2.353, "l_m": 2.013, "w_m": 0.567, "dist_m": 5.59, "img_box_px": [810, 102, 1242, 630]},
+  {"name": "SM_Desk_Per", "type": "desk", "h_m": 0.749, "l_m": 1.507, "w_m": 0.79, "dist_m": 3.79, "img_box_px": [714, 522, 1206, 846]},
+  {"name": "RFOW_Chair_Visitor_1", "type": "chair", "h_m": 0.834, "l_m": 0.515, "w_m": 0.469, "dist_m": 3.26, "img_box_px": [870, 606, 1086, 942]},
+  {"name": "RFOW_Chair_Visitor_2", "type": "chair", "h_m": 0.834, "l_m": 0.515, "w_m": 0.469, "dist_m": 3.83, "img_box_px": [1134, 558, 1350, 858]},
+  {"name": "SM_Chair_Per", "type": "office chair", "h_m": 1.177, "l_m": 0.621, "w_m": 0.598, "dist_m": 5.26, "img_box_px": [834, 402, 966, 534]},
+  {"name": "RFOW_Bin_Per", "type": "bin", "h_m": 0.35, "l_m": 0.287, "w_m": 0.213, "dist_m": 4.55, "img_box_px": [570, 666, 666, 786]}
+ ],
+ "reference_objects_note": "Real sizes in metres of furniture this camera sees (Blender audit, issue #123): h = height, l/w = length/width, dist_m = camera to nearest visible point, img_box_px = box of the visible part in this web image (x0, y0, x1, y1). check = the measured box is outside the normal size for the guessed type (often because it holds more parts, such as a back panel): look before you trust it. Compare a placed figure with an object at the same distance."
 }

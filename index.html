@@ -3,7 +3,9 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Første dag på Chip’R Chips</title>
+    <!-- Soft fade from page to page (#505); here and not in a stylesheet, so it is on before the first paint. -->
+    <style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+    <title>En ny dag på Kjesken Chips</title>
     <script>
       // The robot fight sandbox (#147) has its own page, robot.html; ?robot is the short way in. Stop this page first
       // so the game never starts (or touches the save) on the way.
@@ -21,6 +23,11 @@
         window.stop();
         location.replace('repair.html' + location.search);
       }
+      // Krimklubben (#454) likewise: krim.html, or ?krim for short.
+      if (new URLSearchParams(location.search).has('krim')) {
+        window.stop();
+        location.replace('krim.html' + location.search);
+      }
       // Måsekrigen, the online game with Einar at bedtime (#364), likewise: masekrigen.html, or ?maaker for short.
       if (new URLSearchParams(location.search).has('maaker')) {
         window.stop();
@@ -30,6 +37,16 @@
       if (new URLSearchParams(location.search).has('kjelke')) {
         window.stop();
         location.replace('sled.html' + location.search);
+      }
+      // Kjedekast, downhill trail biking (#581), likewise: bike.html, or ?sykkel for short.
+      if (new URLSearchParams(location.search).has('sykkel')) {
+        window.stop();
+        location.replace('bike.html' + location.search);
+      }
+      // Folkracet, the gravel race in Lars-Owe's Volvo (#582), likewise: rally.html, or ?folkrace for short.
+      if (new URLSearchParams(location.search).has('folkrace')) {
+        window.stop();
+        location.replace('rally.html' + location.search);
       }
       // The model kit sandbox (#210) likewise: kit.html, or ?bygg for short.
       if (new URLSearchParams(location.search).has('bygg')) {
@@ -86,7 +103,7 @@
         window.stop();
         location.replace('ki.html' + location.search);
       }
-      // The CRC-nett sandbox (#297) likewise: crcnett.html, or ?crcnett for short.
+      // The Kjesken-nett sandbox (#297) likewise: crcnett.html, or ?crcnett for short.
       if (new URLSearchParams(location.search).has('crcnett')) {
         window.stop();
         location.replace('crcnett.html' + location.search);
@@ -104,31 +121,43 @@
     </script>
     <link rel="icon" type="image/png" sizes="32x32" href="icons/game-32.png" />
     <link rel="apple-touch-icon" href="icons/game-180.png" />
-    <script type="module" crossorigin src="./assets/main-Oedt3ZeD.js"></script>
+    <script type="module" crossorigin src="./assets/main-Cc3poCRR.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/audio-C2uvC6vY.js">
     <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-P2Xu9kJm.js">
-    <link rel="modulepreload" crossorigin href="./assets/routine-CuyBmnS-.js">
-    <link rel="modulepreload" crossorigin href="./assets/calendar-3iWlR4_d.js">
-    <link rel="modulepreload" crossorigin href="./assets/i18n-DO3mV0bp.js">
-    <link rel="modulepreload" crossorigin href="./assets/calendar-il68w6qN.js">
-    <link rel="modulepreload" crossorigin href="./assets/relationships-C1drbxAj.js">
-    <link rel="modulepreload" crossorigin href="./assets/play-DxDVGgqE.js">
-    <link rel="modulepreload" crossorigin href="./assets/league-BCyBx0W9.js">
-    <link rel="modulepreload" crossorigin href="./assets/stamps-Fwh12tAf.js">
-    <link rel="modulepreload" crossorigin href="./assets/phaser.esm-C0r02wnA.js">
-    <link rel="modulepreload" crossorigin href="./assets/scene-art-5FxKlv3K.js">
+    <link rel="modulepreload" crossorigin href="./assets/routine-QPLpU3lk.js">
+    <link rel="modulepreload" crossorigin href="./assets/calendar-By6PtsX_.js">
+    <link rel="modulepreload" crossorigin href="./assets/state-s_B8QLf2.js">
+    <link rel="modulepreload" crossorigin href="./assets/calendar-DAU0-JWf.js">
+    <link rel="modulepreload" crossorigin href="./assets/shared-clock-FE5VLqiX.js">
+    <link rel="modulepreload" crossorigin href="./assets/company-DIuj93wq.js">
+    <link rel="modulepreload" crossorigin href="./assets/i18n-BAdQu-Qw.js">
+    <link rel="modulepreload" crossorigin href="./assets/relationships-OexPOIpA.js">
+    <link rel="modulepreload" crossorigin href="./assets/play-BacH8VCP.js">
+    <link rel="modulepreload" crossorigin href="./assets/save-FShyGQB9.js">
+    <link rel="modulepreload" crossorigin href="./assets/phaser.esm-09bc8hZp.js">
+    <link rel="modulepreload" crossorigin href="./assets/motion-DTvrNkxh.js">
+    <link rel="modulepreload" crossorigin href="./assets/side-sky-B7z3vB0Q.js">
+    <link rel="modulepreload" crossorigin href="./assets/league-a7QVO59Y.js">
+    <link rel="modulepreload" crossorigin href="./assets/cast-Bnm93DQw.js">
     <link rel="modulepreload" crossorigin href="./assets/home_evening-CvFvoHW7.js">
-    <link rel="modulepreload" crossorigin href="./assets/home-CwvvoBcw.js">
-    <link rel="modulepreload" crossorigin href="./assets/shared-clock-DKH52tX9.js">
-    <link rel="modulepreload" crossorigin href="./assets/visit-log-dCVnqy1E.js">
-    <link rel="modulepreload" crossorigin href="./assets/invites-zIXpDQvE.js">
-    <link rel="modulepreload" crossorigin href="./assets/evening-Cowf_fYU.js">
-    <link rel="modulepreload" crossorigin href="./assets/online-CkfFISlx.js">
+    <link rel="modulepreload" crossorigin href="./assets/scene-art-DvfYvTYS.js">
+    <link rel="modulepreload" crossorigin href="./assets/window-fx-2Xt6Wdpl.js">
+    <link rel="modulepreload" crossorigin href="./assets/sticker-toast-CyAN8g_H.js">
+    <link rel="modulepreload" crossorigin href="./assets/visit-log-CD5w9WtB.js">
+    <link rel="modulepreload" crossorigin href="./assets/stamps-BbkoP4Gi.js">
+    <link rel="modulepreload" crossorigin href="./assets/invites-DAohPjdI.js">
+    <link rel="modulepreload" crossorigin href="./assets/evening-eUx_kWrV.js">
+    <link rel="modulepreload" crossorigin href="./assets/online-DKXPSu56.js">
     <link rel="modulepreload" crossorigin href="./assets/soundscape-QqfujnN5.js">
-    <link rel="modulepreload" crossorigin href="./assets/audio-CNPmwaff.js">
-    <link rel="modulepreload" crossorigin href="./assets/news-B2Vq820E.js">
-    <link rel="modulepreload" crossorigin href="./assets/scene-DY6n3Umm.js">
-    <link rel="stylesheet" crossorigin href="./assets/main-CWWJ1eL4.css">
-    <link rel="stylesheet" crossorigin href="./assets/style-s5yGcjDj.css">
+    <link rel="modulepreload" crossorigin href="./assets/music-control-BfXX3qG0.js">
+    <link rel="modulepreload" crossorigin href="./assets/flags-DfXTlzCd.js">
+    <link rel="modulepreload" crossorigin href="./assets/news-BsKR7b0V.js">
+    <link rel="modulepreload" crossorigin href="./assets/rooms-C6IzkIU9.js">
+    <link rel="modulepreload" crossorigin href="./assets/scene-CXqdKLdY.js">
+    <link rel="stylesheet" crossorigin href="./assets/side-sky-DgGgM-4r.css">
+    <link rel="stylesheet" crossorigin href="./assets/music-control-DsVRmejO.css">
+    <link rel="stylesheet" crossorigin href="./assets/main-51ajJG3H.css">
+    <link rel="stylesheet" crossorigin href="./assets/style-DtAG8Evw.css">
   </head>
   <body>
     <div id="stage"></div>

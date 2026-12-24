@@ -91,5 +91,12 @@
   1680
  ],
  "source_image": "pano_rvl.png",
- "web_scale": 0.642813
+ "web_scale": 0.642813,
+ "reference_objects": [
+  {"name": "SM_Door_Large_S_17", "type": "industrial door", "h_m": 4.0, "l_m": 3.694, "w_m": 0.444, "dist_m": 22.32, "img_box_px": [1817, 270, 2023, 496]},
+  {"name": "SM_R01_ColdRoom_Door2_Body", "type": "industrial door", "h_m": 4.85, "l_m": 4.46, "w_m": 0.56, "dist_m": 12.66, "img_box_px": [3355, 83, 3561, 574]},
+  {"name": "SM_Door_Personnel_W_19", "type": "industrial door", "h_m": 2.552, "l_m": 1.6, "w_m": 0.76, "dist_m": 20.11, "img_box_px": [3727, 349, 3825, 506]},
+  {"name": "SM_X05_GoodsIn_Forklift_F3", "type": "forklift", "h_m": 2.003, "l_m": 3.104, "w_m": 1.195, "dist_m": 19.34, "img_box_px": [1690, 388, 1778, 506]}
+ ],
+ "reference_objects_note": "Real sizes in metres of furniture this camera sees (Blender audit, issue #123): h = height, l/w = length/width, dist_m = camera to nearest visible point, img_box_px = box of the visible part in this web image (x0, y0, x1, y1). check = the measured box is outside the normal size for the guessed type (often because it holds more parts, such as a back panel): look before you trust it. Compare a placed figure with an object at the same distance."
 }

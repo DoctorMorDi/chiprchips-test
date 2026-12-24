@@ -74,5 +74,11 @@
   1440
  ],
  "source_image": "per_office_door.png",
- "web_scale": 0.75
+ "web_scale": 0.75,
+ "reference_objects": [
+  {"name": "SM_Couch_Per", "type": "sofa", "h_m": 0.944, "l_m": 1.583, "w_m": 0.864, "dist_m": 6.16, "img_box_px": [1086, 582, 1338, 774]},
+  {"name": "RFOW_Chair_Visitor_1", "type": "chair", "h_m": 0.834, "l_m": 0.515, "w_m": 0.469, "dist_m": 2.46, "img_box_px": [918, 870, 1146, 1074]},
+  {"name": "RFOW_Chair_Visitor_2", "type": "chair", "h_m": 0.834, "l_m": 0.515, "w_m": 0.469, "dist_m": 2.47, "img_box_px": [342, 894, 558, 930]}
+ ],
+ "reference_objects_note": "Real sizes in metres of furniture this camera sees (Blender audit, issue #123): h = height, l/w = length/width, dist_m = camera to nearest visible point, img_box_px = box of the visible part in this web image (x0, y0, x1, y1). check = the measured box is outside the normal size for the guessed type (often because it holds more parts, such as a back panel): look before you trust it. Compare a placed figure with an object at the same distance."
 }

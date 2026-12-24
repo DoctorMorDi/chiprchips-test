@@ -10,14 +10,20 @@ size in the game).
 - Rows named `<person>_kit` (#243): the company football team in its kit (navy jersey, orange shorts, navy socks; the
   keeper in green), used on the pitch in company matches (`figure` in `src/game/league.ts`). The map never shows them.
   The kit colours are a parameter (`KITS` in `build_sprites.py`), so other teams can get rows.
-- Rows `susanne_kit` and `iben_kit` (#415, the league is mixed): Susanne (dark skin, black cornrows) and Iben (fair
+- Rows `susanne_kit` and `iben_kit` (#415, the league is mixed): Susanne (dark skin, black cornrows) and Ditte (fair
   skin, red ponytail) in the CRC kit, build 0.92. Their looks were added to `build_sprites.py` on corvus after `siri`,
   rendered with Blender 5.2.1 on 2026-11-24 and appended under the atlas (rows 27, 28). Own work.
-- Row `siri` (#302): Siri as she stands in the flavour lab on the map, in what her cutout in the lab scene wears
+- Row `siri` (#302): Tuva as she stands in the flavour lab on the map, in what her cutout in the lab scene wears
   (grey shirt, black jeans, short blond hair). Her look is not in `build_sprites.py`: the wrapper
   `smakslaben/map-sprite/build_siri_sprite.py` in the project folder adds it in memory and runs the tool for her
   row only, and `append_sprites.py` puts the row under the atlas. For a full rebuild, add the look from the wrapper
   to `LOOKS`, after the last row.
+- `teams/<team>.png` (#532): the other football teams, one small sheet per team (rows in `sprites.json` → `teams`, named
+  by player id: lineup, keeper, bench), loaded only for that team's match. Same frames and outline as `people.png`. Each
+  team wears the kit it wears against Chip'R Chips (Siesta y Fiesta and Surströmming in their away kits, like CRC's navy
+  otherwise), the keeper the keepers' black. Looks per player (skin, hair, build; captains as on their approved
+  cut-outs) are data in `tools/map/team-sprites/team_looks.json`; `build_team_sprites.py` there runs the same Blender
+  tool with those looks, `compose_team_sprites.py` makes the sheets (`run_team_sprites.cmd` on corvus does both).
 - `forklift.png`, `pallet_truck.png`: RVL kit trucks at 1.3x real size, forks pointing down.
 - Every sprite faces DOWN on the map; the game rotates it to the direction of travel (true top-down, so this is exact).
 - A dark 1 px outline keeps white coveralls readable on the light floors.

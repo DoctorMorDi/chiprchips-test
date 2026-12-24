@@ -74,5 +74,15 @@
   1440
  ],
  "source_image": "workshop_wide.png",
- "web_scale": 0.75
+ "web_scale": 0.75,
+ "reference_objects": [
+  {"name": "SM_R1_Room_FastDoor1_Body", "type": "industrial door", "h_m": 4.65, "l_m": 5.29, "w_m": 0.54, "dist_m": 3.44, "img_box_px": [1818, 6, 1914, 1074]},
+  {"name": "WS2_Whiteboard", "type": "whiteboard", "h_m": 0.6, "l_m": 1.2, "w_m": 0.02, "dist_m": 5.04, "img_box_px": [1074, 426, 1338, 558], "check": "short (0.60 m < 0.90)"},
+  {"name": "SM_HandForklift_01a.001", "type": "pallet jack", "h_m": 1.132, "l_m": 1.407, "w_m": 0.474, "dist_m": 4.34, "img_box_px": [1230, 630, 1650, 966]},
+  {"name": "WS2_Workbench", "type": "workbench", "h_m": 1.785, "l_m": 1.691, "w_m": 0.806, "dist_m": 8.83, "img_box_px": [1038, 606, 1194, 690], "check": "tall (1.78 m > 1.00)"},
+  {"name": "SM_C3_SpillShelf_Body", "type": "shelf", "h_m": 2.0, "l_m": 1.32, "w_m": 0.82, "dist_m": 11.3, "img_box_px": [1590, 450, 1686, 666]},
+  {"name": "SM_S7_Shelf_Body", "type": "shelf", "h_m": 2.0, "l_m": 1.52, "w_m": 0.62, "dist_m": 5.45, "img_box_px": [126, 486, 210, 882]},
+  {"name": "SM_Door_Personnel_P1_06", "type": "industrial door", "h_m": 2.552, "l_m": 1.6, "w_m": 0.76, "dist_m": 16.79, "img_box_px": [1002, 426, 1038, 486]}
+ ],
+ "reference_objects_note": "Real sizes in metres of furniture this camera sees (Blender audit, issue #123): h = height, l/w = length/width, dist_m = camera to nearest visible point, img_box_px = box of the visible part in this web image (x0, y0, x1, y1). check = the measured box is outside the normal size for the guessed type (often because it holds more parts, such as a back panel): look before you trust it. Compare a placed figure with an object at the same distance."
 }
