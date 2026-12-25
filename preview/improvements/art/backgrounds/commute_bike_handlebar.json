@@ -1,0 +1,12 @@
+{
+ "id": "commute_bike_handlebar",
+ "image": "commute_bike_handlebar.webp",
+ "size": [
+  1920,
+  1080
+ ],
+ "source_image": "Codex (GPT Image) via HUB on corvus 2026-11-29, own work, same licence as the game's art; see public/art/README.md, 'The trip to work (#484)'",
+ "use": "Over the handlebars on the way to work: see-through around the bike, commute_bike_road shows behind it",
+ "note": "First person, nobody is drawn (the player is never shown), so there are no placement rows.",
+ "placement": []
+}

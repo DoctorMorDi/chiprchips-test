@@ -1,0 +1,1 @@
+.bike-pad{grid-template-columns:1fr 1fr 1fr 1fr}.kit .bike-pedal{background:var(--app-card)}.kit .bike-fix{border:2px solid var(--crc-orange);grid-column:1/-1;min-height:56px}.kit .bike-fix[hidden]{display:none}.bike-chain{top:18%}
