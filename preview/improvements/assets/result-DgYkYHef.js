@@ -1,0 +1,1 @@
+var e=`crc.ki.signed`,t={kai:`week27_blamed`,none:`week27_unsent`},n=`handed_in`,r=e=>e.episode===`week-27`&&e.story.nodeId===n;function i(e,n){let i=n?t[n]:void 0;return!i||!r(e)?e:{...e,story:{...e.story,vars:{...e.story.vars,[i]:!0}}}}export{i as n,r,e as t};
